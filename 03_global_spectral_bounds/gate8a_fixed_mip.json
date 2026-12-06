@@ -1,0 +1,1 @@
+{"status": "UNKNOWN", "solver": "OR-Tools CP-SAT", "limit_seconds": 120, "workers": 4, "wall_seconds": 120.01857260000001}

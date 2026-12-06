@@ -1,0 +1,22 @@
+{
+  "verdict": "UNSAT",
+  "seed_inputs": 12,
+  "normalized_extensions": 90,
+  "projective_parents": 75,
+  "parent_positions": 3150,
+  "puncturing_orbits": 2890,
+  "archived_parent_classes": 58,
+  "additional_parent_classes": 17,
+  "archived_parent_orbits": 2176,
+  "additional_parent_orbits": 714,
+  "completed": 2890,
+  "fresh": 2866,
+  "reused": 24,
+  "unresolved": 0,
+  "missing": 0,
+  "gate4_disjoint_exclusions": 2374,
+  "combined": 5264,
+  "solver_sha256": "91b238690df9a7310e454ad9ada95063df572803abe8ca6c1e784fecf6134802",
+  "fresh_solver_cpu_seconds": 5646.4085980000045,
+  "batch_wall_seconds": 572.549809552
+}

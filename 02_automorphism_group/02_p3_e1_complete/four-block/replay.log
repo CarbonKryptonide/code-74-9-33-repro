@@ -1,0 +1,11 @@
+verified peeling -64 0 layer 0 new exclusions 54 total 54
+verified peeling -64 0 layer 1 new exclusions 13 total 67
+verified peeling -64 0 layer 2 new exclusions 10 total 77
+PASS -64 0 77 certificates: all 77 pivot types are impossible
+verified peeling -32 -32 layer 0 new exclusions 57 total 57
+verified peeling -32 -32 layer 1 new exclusions 20 total 77
+PASS -32 -32 117 certificates: all 77 pivot types are impossible
+verified peeling -32 0 layer 0 new exclusions 47 total 47
+verified peeling -32 0 layer 1 new exclusions 13 total 60
+verified peeling -32 0 layer 2 new exclusions 17 total 77
+PASS -32 0 116 certificates: all 77 pivot types are impossible

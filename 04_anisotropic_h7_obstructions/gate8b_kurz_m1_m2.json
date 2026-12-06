@@ -1,0 +1,37 @@
+{
+  "format": "gate8b_kurz_m1_m2_v1",
+  "source": "arXiv:2610.39870 (Sascha Kurz, 2026-10-29), page 15",
+  "Kurz_M2": {
+    "status": "PROVED_UNSAT_ANALYTIC_PARSEVAL",
+    "w_max": 64,
+    "in_mult_dist": {
+      "1": 58,
+      "2": 3
+    },
+    "out_mult_dist": {
+      "1": 11
+    },
+    "sum_3_cosets_LHS": 186,
+    "sum_3_cosets_RHS": 180,
+    "closed_form_w_upper_bound": 63
+  },
+  "Kurz_M1": {
+    "status": "PROVED_1ROW_UNSAT_ALL_150_COSETS",
+    "missing_Q_flat": [
+      25,
+      26,
+      52,
+      55
+    ],
+    "V2": [
+      0,
+      3,
+      45,
+      46
+    ],
+    "good_even_outside_cosets": 150,
+    "positive_control_hits": 8,
+    "all_150_cosets_zero_hits": 150,
+    "wall_seconds_single_core": 13.5378
+  }
+}

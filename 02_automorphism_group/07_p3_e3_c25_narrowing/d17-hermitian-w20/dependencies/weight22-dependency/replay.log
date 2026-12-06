@@ -1,0 +1,467 @@
+{ nodes: 3228252, maps: 836895, classes: 8241 }
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 1000,
+  searched: 3,
+  nodesTotal: 1006,
+  maxNodes: 409,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 2000,
+  searched: 3,
+  nodesTotal: 1006,
+  maxNodes: 409,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 3000,
+  searched: 3,
+  nodesTotal: 1006,
+  maxNodes: 409,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 4000,
+  searched: 4,
+  nodesTotal: 1019,
+  maxNodes: 409,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 5000,
+  searched: 7,
+  nodesTotal: 1028,
+  maxNodes: 409,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 6000,
+  searched: 7,
+  nodesTotal: 1028,
+  maxNodes: 409,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 7000,
+  searched: 16,
+  nodesTotal: 1796,
+  maxNodes: 632,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 8000,
+  searched: 43,
+  nodesTotal: 2196,
+  maxNodes: 632,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    4, 6, 6, 6
+  ],
+  numSystems: 8241,
+  searched: 66,
+  nodesTotal: 3392,
+  maxNodes: 632,
+  timeouts: [],
+  solutions: []
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 1000,
+  searched: 3,
+  nodesTotal: 792,
+  maxNodes: 331,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 2000,
+  searched: 3,
+  nodesTotal: 792,
+  maxNodes: 331,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 3000,
+  searched: 3,
+  nodesTotal: 792,
+  maxNodes: 331,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 4000,
+  searched: 3,
+  nodesTotal: 792,
+  maxNodes: 331,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 5000,
+  searched: 4,
+  nodesTotal: 796,
+  maxNodes: 331,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 6000,
+  searched: 4,
+  nodesTotal: 796,
+  maxNodes: 331,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 7000,
+  searched: 11,
+  nodesTotal: 1432,
+  maxNodes: 394,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 8000,
+  searched: 29,
+  nodesTotal: 1731,
+  maxNodes: 394,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 1, 1, 1,
+    5, 5, 5, 7
+  ],
+  numSystems: 8241,
+  searched: 37,
+  nodesTotal: 2109,
+  maxNodes: 394,
+  timeouts: [],
+  solutions: []
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 1000,
+  searched: 14,
+  nodesTotal: 519,
+  maxNodes: 111,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 2000,
+  searched: 20,
+  nodesTotal: 568,
+  maxNodes: 111,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 3000,
+  searched: 31,
+  nodesTotal: 1244,
+  maxNodes: 505,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 4000,
+  searched: 39,
+  nodesTotal: 2662,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 5000,
+  searched: 42,
+  nodesTotal: 2958,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 6000,
+  searched: 57,
+  nodesTotal: 3694,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 7000,
+  searched: 59,
+  nodesTotal: 4480,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 8000,
+  searched: 66,
+  nodesTotal: 4984,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 9000,
+  searched: 81,
+  nodesTotal: 5727,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 10000,
+  searched: 143,
+  nodesTotal: 8448,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 11000,
+  searched: 187,
+  nodesTotal: 9947,
+  maxNodes: 731,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    4, 5, 6, 7
+  ],
+  numSystems: 11607,
+  searched: 266,
+  nodesTotal: 12689,
+  maxNodes: 731,
+  timeouts: [],
+  solutions: []
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 1000,
+  searched: 2,
+  nodesTotal: 1112,
+  maxNodes: 804,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 2000,
+  searched: 4,
+  nodesTotal: 1142,
+  maxNodes: 804,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 3000,
+  searched: 15,
+  nodesTotal: 1579,
+  maxNodes: 804,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 4000,
+  searched: 19,
+  nodesTotal: 1791,
+  maxNodes: 804,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 5000,
+  searched: 19,
+  nodesTotal: 1791,
+  maxNodes: 804,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 6000,
+  searched: 44,
+  nodesTotal: 2741,
+  maxNodes: 804,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 7000,
+  searched: 44,
+  nodesTotal: 2741,
+  maxNodes: 804,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 8000,
+  searched: 50,
+  nodesTotal: 5533,
+  maxNodes: 1323,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 9000,
+  searched: 62,
+  nodesTotal: 7297,
+  maxNodes: 1323,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 10000,
+  searched: 105,
+  nodesTotal: 10921,
+  maxNodes: 1323,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 11000,
+  searched: 133,
+  nodesTotal: 12047,
+  maxNodes: 1323,
+  timeouts: 0
+}
+{
+  ns: [
+    0, 0, 1, 2,
+    5, 6, 5, 6
+  ],
+  numSystems: 11607,
+  searched: 173,
+  nodesTotal: 14852,
+  maxNodes: 1323,
+  timeouts: [],
+  solutions: []
+}

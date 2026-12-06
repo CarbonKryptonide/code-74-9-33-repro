@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility archive or its exact certificates, please cite it as below."
+title: "Structural Obstructions, Automorphism Restrictions, and Exact Spectral Bounds for Binary Linear [74,9,33]_2 Codes: Reproducibility Archive"
+type: software
+authors:
+  - name: "Carbonkryptonide"
+repository-code: "https://github.com/CarbonKryptonide/code-74-9-33-repro"
+url: "https://github.com/CarbonKryptonide/code-74-9-33-repro"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - coding theory
+  - binary linear codes
+  - projective codes
+  - automorphism groups
+  - computer-assisted proof

@@ -1,0 +1,4 @@
+PASS ordered bins: -64 0 77 types
+PASS ordered bins: -32 -32 77 types
+PASS ordered bins: -32 0 77 types
+PASS ordered-bin integer certificates: 310

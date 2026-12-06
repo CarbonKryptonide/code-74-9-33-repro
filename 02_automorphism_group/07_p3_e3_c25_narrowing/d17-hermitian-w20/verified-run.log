@@ -1,0 +1,7 @@
+canonical 1971 orbit 0 geometry 69120 by-rank 27378,744,40998 distinct-forms 6,2,24 ab 2046 c 88488
+canonical 8655 orbit 1 geometry 102668 by-rank 37862,2292,62514 distinct-forms 8,8,48 ab 3454 c 132690
+canonical 22323 orbit 2 geometry 346042 by-rank 128362,12164,205516 distinct-forms 12,28,88 ab 20238 c 421680
+canonical 43516 orbit 3 geometry 512602 by-rank 169738,26966,315898 distinct-forms 16,80,160 ab 34116 c 622542
+canonical 6873 orbit 4 geometry 778835 by-rank 225890,60005,492940 distinct-forms 21,210,280 ab 57491 c 948045
+case rows 737 geometry survivors 189018 exhausted 189018 capped 0
+total closed 737 capped 0 visits 205289

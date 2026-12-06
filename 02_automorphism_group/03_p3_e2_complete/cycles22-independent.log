@@ -1,0 +1,4 @@
+{ nodes: 83647, leaves: 2290, forms: 32 }
+{"A":[5,5,5,5,2],"anchor":[1,2,4,8,16],"score":{"nodes":83647,"leaves":2290},"forms":32,"systemsWithAllClasses":32,"classSubsets":4380,"classSubsetNodes":864882,"visits":270,"choices":238,"witnesses":[]}
+{"A":[5,5,5,4,3],"anchor":[1,2,4,8,16],"score":{"nodes":83647,"leaves":2290},"forms":32,"systemsWithAllClasses":22,"classSubsets":3509,"classSubsetNodes":458249,"visits":246,"choices":224,"witnesses":[]}
+{"A":[5,5,4,4,4],"anchor":[1,2,4,8,16],"score":{"nodes":83647,"leaves":2290},"forms":32,"systemsWithAllClasses":28,"classSubsets":7359,"classSubsetNodes":415368,"visits":229,"choices":201,"witnesses":[]}

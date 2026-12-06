@@ -1,0 +1,548 @@
+{
+  "griesmer_8_34": 72,
+  "griesmer_9_36": 76,
+  "known_bounds_sources": [
+    "https://www.codetables.de/BKLC/BKLC.php?k=8&n=73&q=2",
+    "https://doi.org/10.1109/18.850690",
+    "https://www.codetables.de/BKLC/BKLC.php?k=8&n=41&q=2",
+    "https://www.codetables.de/BKLC/BKLC.php?k=7&n=41&q=2"
+  ],
+  "parent_residual_griesmer": [
+    [
+      34,
+      41,
+      39
+    ],
+    [
+      36,
+      39,
+      34
+    ],
+    [
+      38,
+      37,
+      33
+    ],
+    [
+      40,
+      35,
+      31
+    ],
+    [
+      42,
+      33,
+      30
+    ],
+    [
+      44,
+      31,
+      27
+    ],
+    [
+      46,
+      29,
+      26
+    ],
+    [
+      48,
+      27,
+      24
+    ],
+    [
+      50,
+      25,
+      23
+    ],
+    [
+      52,
+      23,
+      19
+    ],
+    [
+      54,
+      21,
+      18
+    ],
+    [
+      56,
+      19,
+      16
+    ],
+    [
+      58,
+      17,
+      15
+    ],
+    [
+      60,
+      15,
+      12
+    ],
+    [
+      62,
+      13,
+      11
+    ],
+    [
+      64,
+      11,
+      9
+    ],
+    [
+      66,
+      9,
+      8
+    ]
+  ],
+  "parent_max_weight_bound": 70,
+  "parent_upper_weight_certificate": {
+    "72": {
+      "parseval_nonzero_energy": 13248,
+      "maximum_permitted_energy": 13296,
+      "energy_deficit_budget": 48,
+      "minimum_loss_at_a_nonextreme_coordinate": 16,
+      "max_support_of_nonzero_quadratic": 4,
+      "min_support_of_nonzero_quadratic": 32
+    },
+    "74": {
+      "parseval_nonzero_energy": 13468,
+      "maximum_permitted_energy": 12764,
+      "energy_deficit_budget": -704
+    }
+  },
+  "univariate": {
+    "a17_min": {
+      "status": "OPTIMAL",
+      "wall_seconds": 0.5680889999930514,
+      "branches": 808,
+      "split_cuts_added": 0,
+      "objective_bound": 1.0,
+      "a17": 1,
+      "bmax": 34,
+      "a": {
+        "0": 1,
+        "17": 1,
+        "18": 63,
+        "19": 87,
+        "20": 17,
+        "21": 16,
+        "23": 2,
+        "24": 43,
+        "25": 13,
+        "27": 7,
+        "28": 3,
+        "29": 2,
+        "34": 1
+      }
+    },
+    "a17_max": {
+      "status": "OPTIMAL",
+      "wall_seconds": 0.1683776999998372,
+      "branches": 46,
+      "split_cuts_added": 0,
+      "objective_bound": 57.0,
+      "a17": 57,
+      "bmax": 40,
+      "a": {
+        "0": 1,
+        "17": 57,
+        "18": 43,
+        "20": 13,
+        "22": 68,
+        "23": 62,
+        "25": 7,
+        "26": 1,
+        "27": 2,
+        "28": 1,
+        "40": 1
+      }
+    },
+    "b33_or_above": {
+      "status": "OPTIMAL",
+      "wall_seconds": 0.3320864999986952,
+      "branches": 263,
+      "split_cuts_added": 0,
+      "a17": 57,
+      "bmax": 34,
+      "a": {
+        "0": 1,
+        "17": 57,
+        "18": 9,
+        "20": 104,
+        "23": 62,
+        "24": 7,
+        "25": 7,
+        "27": 2,
+        "30": 6,
+        "34": 1
+      }
+    },
+    "b41": {
+      "status": "OPTIMAL",
+      "wall_seconds": 0.13223509999806993,
+      "branches": 72,
+      "split_cuts_added": 0,
+      "a17": 37,
+      "bmax": 41,
+      "a": {
+        "0": 1,
+        "17": 37,
+        "18": 60,
+        "19": 28,
+        "20": 2,
+        "21": 2,
+        "22": 28,
+        "23": 60,
+        "24": 37,
+        "41": 1
+      }
+    }
+  },
+  "bivariate_dual_total_cutoff": null,
+  "bivariate": {
+    "a17_min": {
+      "status": "OPTIMAL",
+      "wall_seconds": 5.752061000006506,
+      "branches": 8517,
+      "split_cuts_added": 0,
+      "objective_bound": 1.0,
+      "a17": 1,
+      "bmax": 33,
+      "a": {
+        "0": 1,
+        "17": 1,
+        "18": 52,
+        "19": 96,
+        "20": 38,
+        "24": 25,
+        "25": 30,
+        "26": 4,
+        "28": 8,
+        "33": 1
+      },
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          1
+        ],
+        [
+          16,
+          18,
+          52
+        ],
+        [
+          17,
+          19,
+          96
+        ],
+        [
+          14,
+          20,
+          34
+        ],
+        [
+          16,
+          20,
+          4
+        ],
+        [
+          10,
+          24,
+          25
+        ],
+        [
+          9,
+          25,
+          3
+        ],
+        [
+          17,
+          25,
+          27
+        ],
+        [
+          14,
+          26,
+          4
+        ],
+        [
+          16,
+          28,
+          8
+        ],
+        [
+          9,
+          33,
+          1
+        ]
+      ],
+      "violations_of_full_bivariate_system": []
+    },
+    "a17_max": {
+      "status": "OPTIMAL",
+      "wall_seconds": 3.698668799988809,
+      "branches": 2199,
+      "split_cuts_added": 1,
+      "objective_bound": 57.0,
+      "a17": 57,
+      "bmax": 32,
+      "a": {
+        "0": 1,
+        "17": 57,
+        "18": 8,
+        "20": 105,
+        "21": 2,
+        "23": 56,
+        "24": 8,
+        "25": 13,
+        "28": 1,
+        "32": 5
+      },
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          57
+        ],
+        [
+          16,
+          18,
+          8
+        ],
+        [
+          14,
+          20,
+          105
+        ],
+        [
+          17,
+          21,
+          2
+        ],
+        [
+          11,
+          23,
+          19
+        ],
+        [
+          15,
+          23,
+          5
+        ],
+        [
+          17,
+          23,
+          32
+        ],
+        [
+          16,
+          24,
+          8
+        ],
+        [
+          13,
+          25,
+          12
+        ],
+        [
+          17,
+          25,
+          1
+        ],
+        [
+          12,
+          28,
+          1
+        ],
+        [
+          16,
+          32,
+          5
+        ]
+      ],
+      "violations_of_full_bivariate_system": []
+    },
+    "b33_or_above": {
+      "status": "OPTIMAL",
+      "wall_seconds": 8.35312719999638,
+      "branches": 8875,
+      "split_cuts_added": 0,
+      "a17": 53,
+      "bmax": 36,
+      "a": {
+        "0": 1,
+        "17": 53,
+        "18": 52,
+        "21": 10,
+        "22": 68,
+        "23": 56,
+        "24": 5,
+        "25": 9,
+        "36": 2
+      },
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          53
+        ],
+        [
+          16,
+          18,
+          52
+        ],
+        [
+          17,
+          21,
+          10
+        ],
+        [
+          12,
+          22,
+          68
+        ],
+        [
+          17,
+          23,
+          56
+        ],
+        [
+          16,
+          24,
+          5
+        ],
+        [
+          17,
+          25,
+          9
+        ],
+        [
+          8,
+          36,
+          1
+        ],
+        [
+          10,
+          36,
+          1
+        ]
+      ],
+      "violations_of_full_bivariate_system": []
+    },
+    "b41": {
+      "status": "OPTIMAL",
+      "wall_seconds": 0.7146042000094894,
+      "branches": 539,
+      "split_cuts_added": 0,
+      "a17": 45,
+      "bmax": 41,
+      "a": {
+        "0": 1,
+        "17": 45,
+        "18": 52,
+        "19": 4,
+        "20": 26,
+        "21": 26,
+        "22": 4,
+        "23": 52,
+        "24": 45,
+        "41": 1
+      },
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          45
+        ],
+        [
+          16,
+          18,
+          52
+        ],
+        [
+          17,
+          19,
+          4
+        ],
+        [
+          14,
+          20,
+          2
+        ],
+        [
+          16,
+          20,
+          24
+        ],
+        [
+          17,
+          21,
+          26
+        ],
+        [
+          12,
+          22,
+          4
+        ],
+        [
+          17,
+          23,
+          52
+        ],
+        [
+          10,
+          24,
+          32
+        ],
+        [
+          12,
+          24,
+          1
+        ],
+        [
+          14,
+          24,
+          11
+        ],
+        [
+          16,
+          24,
+          1
+        ],
+        [
+          17,
+          41,
+          1
+        ]
+      ],
+      "violations_of_full_bivariate_system": []
+    }
+  },
+  "a17_upper_certificate": {
+    "weight_polynomial": "1_{w odd} (w-23)(w-25)/48",
+    "upper_bound_numerator": 11008,
+    "upper_bound_denominator": 192,
+    "integer_upper_bound": 57
+  }
+}

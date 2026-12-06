@@ -1,0 +1,17 @@
+{"normalized":8554,"shapes":8}
+{"shape":[0,1,2,3,5,6,7,8,9,11,12,13],"maps":34,"mapClasses":7,"outsidePatterns":10480}
+{"T":[0,1,2,3,5,6,7,8,9,11,12,13],"profiles":1249,"systems":299901,"nodes":16,"maxNodes":5,"timeouts":[],"solutions":[]}
+{"shape":[0,1,2,3,5,6,7,8,9,11,12,14],"maps":47,"mapClasses":16,"outsidePatterns":5639}
+{"T":[0,1,2,3,5,6,7,8,9,11,12,14],"profiles":2695,"systems":375857,"nodes":0,"maxNodes":0,"timeouts":[],"solutions":[]}
+{"shape":[0,1,2,3,5,6,7,8,9,11,12,19],"maps":22,"mapClasses":3,"outsidePatterns":5638}
+{"T":[0,1,2,3,5,6,7,8,9,11,12,19],"profiles":529,"systems":57424,"nodes":0,"maxNodes":0,"timeouts":[],"solutions":[]}
+{"shape":[0,1,2,3,5,6,8,9,11,13,14,20],"maps":0,"mapClasses":0,"outsidePatterns":1765}
+{"T":[0,1,2,3,5,6,8,9,11,13,14,20],"profiles":0,"systems":0,"nodes":0,"maxNodes":0,"timeouts":[],"solutions":[]}
+{"shape":[0,1,2,3,5,6,8,10,11,12,14,15],"maps":68,"mapClasses":18,"outsidePatterns":20231}
+{"T":[0,1,2,3,5,6,8,10,11,12,14,15],"profiles":3252,"systems":1053324,"nodes":228,"maxNodes":10,"timeouts":[],"solutions":[]}
+{"shape":[0,1,2,3,5,6,8,10,11,12,14,18],"maps":52,"mapClasses":8,"outsidePatterns":10754}
+{"T":[0,1,2,3,5,6,8,10,11,12,14,18],"profiles":1400,"systems":357285,"nodes":165,"maxNodes":37,"timeouts":[],"solutions":[]}
+{"shape":[0,1,2,3,5,6,8,10,11,12,15,20],"maps":100,"mapClasses":8,"outsidePatterns":10862}
+{"T":[0,1,2,3,5,6,8,10,11,12,15,20],"profiles":1229,"systems":124291,"nodes":0,"maxNodes":0,"timeouts":[],"solutions":[]}
+{"shape":[0,1,2,3,5,8,10,11,15,17,19,20],"maps":96,"mapClasses":1,"outsidePatterns":79092}
+{"T":[0,1,2,3,5,8,10,11,15,17,19,20],"profiles":156,"systems":47604,"nodes":25,"maxNodes":25,"timeouts":[],"solutions":[]}

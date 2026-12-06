@@ -1,0 +1,20 @@
+{
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "command": [
+    "g++",
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-Wall",
+    "-Wextra",
+    "gate3_walsh.cpp",
+    "-o",
+    "gate3_walsh"
+  ],
+  "affinity": [
+    0
+  ],
+  "compile_wall_seconds": 4.125321989,
+  "source_sha256": "99b63b8739ec678161c905c5e3bf36143c0e2d6a0037197da66ae59d572fbb4f",
+  "binary_sha256": "91b238690df9a7310e454ad9ada95063df572803abe8ca6c1e784fecf6134802"
+}

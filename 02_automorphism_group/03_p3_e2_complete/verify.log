@@ -1,0 +1,6 @@
+cycles22-independent: 3 checked rows, zero witnesses
+cycles22-dependent: 1 checked rows, zero witnesses
+cycles23-rank4: 6 checked rows, zero witnesses
+cycles23-rank5: 14 checked rows, zero witnesses
+cycles23-rank5-four-fives: 1 checked rows, zero witnesses
+PASS: all five exact checks completed.

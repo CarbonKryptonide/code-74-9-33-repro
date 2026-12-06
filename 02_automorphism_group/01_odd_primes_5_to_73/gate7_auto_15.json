@@ -1,0 +1,65 @@
+{
+ "status": "UNSAT",
+ "seconds": 3.2599174609999864,
+ "stdout": "UNSAT 1:1 2:0 6:4 31:0 213:0 1543:0 320:320 nodes 325 700 3146392 520 0 0 0 0",
+ "stderr": "rank0=8 rank1=16 rank2=34 rank3=42 rank4=50 rank5=50\ns 1 classes 1 pass 1\ns 2 classes 2 pass 0\ns 3 classes 6 pass 4\ns 4 classes 31 pass 0\ns 5 classes 213 pass 0\ns 6 classes 1543 pass 0\ns 7 classes 320 pass 320",
+ "levels": [
+  {
+   "number_of_outside_orbits": 1,
+   "representatives": 1,
+   "admitted_to_inside_solver": 1,
+   "prepruned_at_generation": false
+  },
+  {
+   "number_of_outside_orbits": 2,
+   "representatives": 2,
+   "admitted_to_inside_solver": 0,
+   "prepruned_at_generation": false
+  },
+  {
+   "number_of_outside_orbits": 3,
+   "representatives": 6,
+   "admitted_to_inside_solver": 4,
+   "prepruned_at_generation": false
+  },
+  {
+   "number_of_outside_orbits": 4,
+   "representatives": 31,
+   "admitted_to_inside_solver": 0,
+   "prepruned_at_generation": false
+  },
+  {
+   "number_of_outside_orbits": 5,
+   "representatives": 213,
+   "admitted_to_inside_solver": 0,
+   "prepruned_at_generation": false
+  },
+  {
+   "number_of_outside_orbits": 6,
+   "representatives": 1543,
+   "admitted_to_inside_solver": 0,
+   "prepruned_at_generation": false
+  },
+  {
+   "number_of_outside_orbits": 7,
+   "representatives": 320,
+   "admitted_to_inside_solver": 320,
+   "prepruned_at_generation": true
+  }
+ ],
+ "inverse_search_nodes_at_bit_depth": [
+  325,
+  700,
+  3146392,
+  520,
+  0,
+  0,
+  0,
+  0
+ ],
+ "limit_seconds": 900,
+ "source": {
+  "file": "gate7_auto_15.cpp",
+  "sha256": "eb3ba789feaabb9fc4207983cabd430c314d8229532da480b1cfcd17adc343ad"
+ }
+}

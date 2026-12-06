@@ -1,0 +1,6 @@
+{"A":[6,6,5,4,2],"f":[21,22,25,26,29,30],"classSubsets":[64,0,96,32],"nodes":{"visits":0,"choices":0},"witness":[]}
+{"A":[6,6,4,4,3],"f":[21,22,25,26,29,30],"classSubsets":[64,96,96,48],"nodes":{"visits":1,"choices":0},"witness":[]}
+{"A":[6,5,4,4,4],"f":[21,22,25,26,29,30],"classSubsets":[0,96,96,96],"nodes":{"visits":0,"choices":0},"witness":[]}
+{"A":[5,5,5,5,3],"f":[6,13,19,27,29,30],"classSubsets":[1104,1104,1104,288],"nodes":{"visits":44129,"choices":44128},"witness":[]}
+{"A":[5,5,5,5,3],"f":[13,14,19,22,27,29],"classSubsets":[1152,1152,1152,288],"nodes":{"visits":135101,"choices":135100},"witness":[]}
+{"A":[5,5,5,5,3],"f":[13,14,19,27,29,30],"classSubsets":[64,64,64,96],"nodes":{"visits":1,"choices":0},"witness":[]}

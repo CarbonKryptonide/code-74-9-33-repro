@@ -1,0 +1,112 @@
+{
+  A: [ 5, 6, 6, 6, 0 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 2072,
+  forms: 38
+}
+{
+  A: [ 6, 6, 6, 4, 1 ],
+  anchor: [ 1, 2, 4, 8, 16, 31 ],
+  raw: 736281,
+  all: 0,
+  forms: 0
+}
+{
+  A: [ 6, 6, 6, 4, 1 ],
+  anchor: [ 1, 2, 4, 8, 15, 16 ],
+  raw: 736281,
+  all: 60,
+  forms: 1
+}
+{
+  A: [ 5, 6, 6, 5, 1 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 822,
+  forms: 16
+}
+{
+  A: [ 6, 6, 6, 3, 2 ],
+  anchor: [ 1, 2, 4, 8, 16, 31 ],
+  raw: 736281,
+  all: 0,
+  forms: 0
+}
+{
+  A: [ 6, 6, 6, 3, 2 ],
+  anchor: [ 1, 2, 4, 8, 15, 16 ],
+  raw: 736281,
+  all: 60,
+  forms: 1
+}
+{
+  A: [ 5, 6, 6, 4, 2 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 2072,
+  forms: 38
+}
+{
+  A: [ 5, 6, 5, 5, 2 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 822,
+  forms: 16
+}
+{
+  A: [ 5, 6, 6, 3, 3 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 822,
+  forms: 16
+}
+{
+  A: [ 6, 6, 4, 4, 3 ],
+  anchor: [ 1, 2, 4, 8, 16, 31 ],
+  raw: 736281,
+  all: 0,
+  forms: 0
+}
+{
+  A: [ 6, 6, 4, 4, 3 ],
+  anchor: [ 1, 2, 4, 8, 15, 16 ],
+  raw: 736281,
+  all: 60,
+  forms: 1
+}
+{
+  A: [ 5, 6, 5, 4, 3 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 822,
+  forms: 16
+}
+{
+  A: [ 5, 6, 4, 4, 4 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 2072,
+  forms: 38
+}
+{
+  A: [ 5, 5, 5, 4, 4 ],
+  anchor: [ 1, 2, 4, 8, 16 ],
+  raw: 736281,
+  all: 822,
+  forms: 16
+}
+{"A":[5,6,6,6,0],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":2072},"forms":38,"systemsWithAllClasses":5,"classSubsets":158,"classSubsetNodes":1163379,"visits":5,"choices":0,"witnesses":[]}
+{"A":[6,6,6,4,1],"anchor":[1,2,4,8,16,31],"score":{"raw":736281,"all":0},"forms":0,"systemsWithAllClasses":0,"classSubsets":0,"classSubsetNodes":0,"visits":0,"choices":0,"witnesses":[]}
+{"A":[6,6,6,4,1],"anchor":[1,2,4,8,15,16],"score":{"raw":736281,"all":60},"forms":1,"systemsWithAllClasses":1,"classSubsets":60,"classSubsetNodes":60268,"visits":1,"choices":0,"witnesses":[]}
+{"A":[5,6,6,5,1],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":822},"forms":16,"systemsWithAllClasses":3,"classSubsets":6838,"classSubsetNodes":748766,"visits":3,"choices":0,"witnesses":[]}
+{"A":[6,6,6,3,2],"anchor":[1,2,4,8,16,31],"score":{"raw":736281,"all":0},"forms":0,"systemsWithAllClasses":0,"classSubsets":0,"classSubsetNodes":0,"visits":0,"choices":0,"witnesses":[]}
+{"A":[6,6,6,3,2],"anchor":[1,2,4,8,15,16],"score":{"raw":736281,"all":60},"forms":1,"systemsWithAllClasses":1,"classSubsets":82,"classSubsetNodes":58921,"visits":1,"choices":0,"witnesses":[]}
+{"A":[5,6,6,4,2],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":2072},"forms":38,"systemsWithAllClasses":3,"classSubsets":296,"classSubsetNodes":211234,"visits":3,"choices":0,"witnesses":[]}
+{"A":[5,6,5,5,2],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":822},"forms":16,"systemsWithAllClasses":3,"classSubsets":1990,"classSubsetNodes":501295,"visits":3,"choices":0,"witnesses":[]}
+{"A":[5,6,6,3,3],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":822},"forms":16,"systemsWithAllClasses":3,"classSubsets":5856,"classSubsetNodes":492232,"visits":3,"choices":0,"witnesses":[]}
+{"A":[6,6,4,4,3],"anchor":[1,2,4,8,16,31],"score":{"raw":736281,"all":0},"forms":0,"systemsWithAllClasses":0,"classSubsets":0,"classSubsetNodes":0,"visits":0,"choices":0,"witnesses":[]}
+{"A":[6,6,4,4,3],"anchor":[1,2,4,8,15,16],"score":{"raw":736281,"all":60},"forms":1,"systemsWithAllClasses":1,"classSubsets":68,"classSubsetNodes":33039,"visits":1,"choices":0,"witnesses":[]}
+{"A":[5,6,5,4,3],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":822},"forms":16,"systemsWithAllClasses":3,"classSubsets":3136,"classSubsetNodes":164747,"visits":3,"choices":0,"witnesses":[]}
+{"A":[5,6,4,4,4],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":2072},"forms":38,"systemsWithAllClasses":3,"classSubsets":80,"classSubsetNodes":150040,"visits":3,"choices":0,"witnesses":[]}
+{"A":[5,5,5,4,4],"anchor":[1,2,4,8,16],"score":{"raw":736281,"all":822},"forms":16,"systemsWithAllClasses":3,"classSubsets":416,"classSubsetNodes":97901,"visits":3,"choices":0,"witnesses":[]}

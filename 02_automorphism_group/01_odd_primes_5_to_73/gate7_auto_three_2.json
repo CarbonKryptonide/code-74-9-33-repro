@@ -1,0 +1,10 @@
+{
+ "status": "UNRESOLVED_TIMEOUT",
+ "method": "CP-SAT orbit selection",
+ "wall_seconds": 300.0057114,
+ "branches": 130080,
+ "conflicts": 15929,
+ "limit_seconds": 300,
+ "distinct_weight_rows": 191,
+ "boolean_orbits": 191
+}

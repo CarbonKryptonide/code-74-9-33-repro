@@ -1,0 +1,564 @@
+{
+  "parent_weight_enumerator": {
+    "0": 1,
+    "18": 80,
+    "20": 65,
+    "22": 44,
+    "24": 40,
+    "26": 12,
+    "28": 13,
+    "32": 1
+  },
+  "parent_automorphism_order": 4,
+  "parent_orbits": [
+    [
+      0,
+      7,
+      11,
+      18
+    ],
+    [
+      1,
+      15,
+      24,
+      28
+    ],
+    [
+      2,
+      10,
+      16,
+      20
+    ],
+    [
+      3,
+      17,
+      26,
+      33
+    ],
+    [
+      4,
+      14,
+      27,
+      32
+    ],
+    [
+      5,
+      12,
+      23,
+      31
+    ],
+    [
+      6,
+      13,
+      22,
+      30
+    ],
+    [
+      8,
+      21,
+      38,
+      40
+    ],
+    [
+      9,
+      19,
+      35,
+      39
+    ],
+    [
+      25
+    ],
+    [
+      29,
+      34,
+      36,
+      37
+    ],
+    [
+      41
+    ]
+  ],
+  "parent_maps_on_basis": [
+    [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    [
+      206,
+      161,
+      196,
+      164,
+      155,
+      140,
+      128,
+      64
+    ],
+    [
+      64,
+      189,
+      109,
+      159,
+      170,
+      184,
+      206,
+      1
+    ],
+    [
+      128,
+      249,
+      162,
+      212,
+      201,
+      243,
+      1,
+      206
+    ]
+  ],
+  "classes": [
+    {
+      "representative": 0,
+      "members": [
+        0,
+        7,
+        11,
+        18
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 33,
+        "18": 47,
+        "19": 33,
+        "20": 32,
+        "21": 24,
+        "22": 20,
+        "23": 21,
+        "24": 19,
+        "25": 7,
+        "26": 5,
+        "27": 9,
+        "28": 4,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 1,
+      "members": [
+        1,
+        15,
+        24,
+        28
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 37,
+        "18": 43,
+        "19": 29,
+        "20": 36,
+        "21": 20,
+        "22": 24,
+        "23": 25,
+        "24": 15,
+        "25": 7,
+        "26": 5,
+        "27": 9,
+        "28": 4,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 2,
+      "members": [
+        2,
+        10,
+        16,
+        20
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 33,
+        "18": 47,
+        "19": 31,
+        "20": 34,
+        "21": 24,
+        "22": 20,
+        "23": 25,
+        "24": 15,
+        "25": 7,
+        "26": 5,
+        "27": 7,
+        "28": 6,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 3,
+      "members": [
+        3,
+        17,
+        26,
+        33
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 33,
+        "18": 47,
+        "19": 31,
+        "20": 34,
+        "21": 24,
+        "22": 20,
+        "23": 25,
+        "24": 15,
+        "25": 7,
+        "26": 5,
+        "27": 7,
+        "28": 6,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 4,
+      "members": [
+        4,
+        14,
+        27,
+        32
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 38,
+        "18": 42,
+        "19": 24,
+        "20": 41,
+        "21": 26,
+        "22": 18,
+        "23": 22,
+        "24": 18,
+        "25": 8,
+        "26": 4,
+        "27": 10,
+        "28": 3,
+        "32": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 5,
+      "members": [
+        5,
+        12,
+        23,
+        31
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 29,
+        "18": 51,
+        "19": 37,
+        "20": 28,
+        "21": 28,
+        "22": 16,
+        "23": 17,
+        "24": 23,
+        "25": 7,
+        "26": 5,
+        "27": 9,
+        "28": 4,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 6,
+      "members": [
+        6,
+        13,
+        22,
+        30
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 35,
+        "18": 45,
+        "19": 29,
+        "20": 36,
+        "21": 24,
+        "22": 20,
+        "23": 25,
+        "24": 15,
+        "25": 5,
+        "26": 7,
+        "27": 9,
+        "28": 4,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 8,
+      "members": [
+        8,
+        21,
+        38,
+        40
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 34,
+        "18": 46,
+        "19": 30,
+        "20": 35,
+        "21": 24,
+        "22": 20,
+        "23": 24,
+        "24": 16,
+        "25": 6,
+        "26": 6,
+        "27": 10,
+        "28": 3,
+        "32": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 9,
+      "members": [
+        9,
+        19,
+        35,
+        39
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 35,
+        "18": 45,
+        "19": 33,
+        "20": 32,
+        "21": 20,
+        "22": 24,
+        "23": 21,
+        "24": 19,
+        "25": 9,
+        "26": 3,
+        "27": 9,
+        "28": 4,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 25,
+      "members": [
+        25
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 40,
+        "18": 40,
+        "19": 28,
+        "20": 37,
+        "21": 12,
+        "22": 32,
+        "23": 28,
+        "24": 12,
+        "25": 12,
+        "27": 8,
+        "28": 5,
+        "32": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 29,
+      "members": [
+        29,
+        34,
+        36,
+        37
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 35,
+        "18": 45,
+        "19": 33,
+        "20": 32,
+        "21": 20,
+        "22": 24,
+        "23": 21,
+        "24": 19,
+        "25": 9,
+        "26": 3,
+        "27": 9,
+        "28": 4,
+        "31": 1
+      },
+      "additional_maps": {}
+    },
+    {
+      "representative": 41,
+      "members": [
+        41
+      ],
+      "weight_enumerator": {
+        "0": 1,
+        "17": 32,
+        "18": 48,
+        "19": 32,
+        "20": 33,
+        "21": 20,
+        "22": 24,
+        "23": 28,
+        "24": 12,
+        "25": 12,
+        "27": 4,
+        "28": 9,
+        "32": 1
+      },
+      "additional_maps": {}
+    }
+  ],
+  "classification_wall_seconds": 0.5960175000000163,
+  "solves": [
+    {
+      "representative": 0,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 22139,
+      "conflicts": 3956,
+      "solver_wall_seconds": 289.6523452,
+      "instance_wall_seconds": 290.0028086000002,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 293.9584726000003
+    },
+    {
+      "representative": 1,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 22090,
+      "conflicts": 4218,
+      "solver_wall_seconds": 289.7201623,
+      "instance_wall_seconds": 290.01007110000046,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 294.0003019000005
+    },
+    {
+      "representative": 2,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 10207,
+      "conflicts": 3961,
+      "solver_wall_seconds": 289.6730754,
+      "instance_wall_seconds": 290.0082878000003,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 294.0068154999999
+    },
+    {
+      "representative": 3,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 24838,
+      "conflicts": 4050,
+      "solver_wall_seconds": 289.6540258,
+      "instance_wall_seconds": 290.00920399999995,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 294.01305290000073
+    },
+    {
+      "representative": 4,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 38692,
+      "conflicts": 4079,
+      "solver_wall_seconds": 289.6606951,
+      "instance_wall_seconds": 290.0105287000006,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 294.02683199999956
+    },
+    {
+      "representative": 5,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 30261,
+      "conflicts": 4133,
+      "solver_wall_seconds": 289.7338932,
+      "instance_wall_seconds": 290.0071946999997,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 294.0017878000008
+    },
+    {
+      "representative": 6,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 11752,
+      "conflicts": 4161,
+      "solver_wall_seconds": 289.71501010000003,
+      "instance_wall_seconds": 290.00572770000053,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 293.9715145
+    },
+    {
+      "representative": 8,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 30462,
+      "conflicts": 4713,
+      "solver_wall_seconds": 289.66644030000003,
+      "instance_wall_seconds": 290.0076273000004,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 294.0126277999998
+    },
+    {
+      "representative": 9,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 27818,
+      "conflicts": 3919,
+      "solver_wall_seconds": 289.6515324,
+      "instance_wall_seconds": 290.0152248000004,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 293.69338509999943
+    },
+    {
+      "representative": 25,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 28446,
+      "conflicts": 4219,
+      "solver_wall_seconds": 289.7170671,
+      "instance_wall_seconds": 290.00790140000026,
+      "residual_automorphism_order": 4,
+      "process_wall_seconds": 293.91734540000016
+    },
+    {
+      "representative": 29,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 21545,
+      "conflicts": 4122,
+      "solver_wall_seconds": 289.6580783,
+      "instance_wall_seconds": 290.00521260000005,
+      "residual_automorphism_order": 1,
+      "process_wall_seconds": 294.00691649999953
+    },
+    {
+      "representative": 41,
+      "status": "UNKNOWN",
+      "solver": "OR-Tools CP-SAT 9.15.6755",
+      "branches": 13073,
+      "conflicts": 4180,
+      "solver_wall_seconds": 289.66040250000003,
+      "instance_wall_seconds": 290.0083513999998,
+      "residual_automorphism_order": 4,
+      "process_wall_seconds": 294.01124939999954
+    }
+  ]
+}

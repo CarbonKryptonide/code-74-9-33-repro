@@ -1,0 +1,80 @@
+[
+ {
+  "c": 13,
+  "r": 10,
+  "m": [
+   4,
+   4,
+   5
+  ],
+  "nprofiles": 219,
+  "status": "UNKNOWN",
+  "branches": 33014,
+  "seconds": 8.009234300000001
+ },
+ {
+  "c": 14,
+  "r": 5,
+  "m": [
+   3,
+   3,
+   8
+  ],
+  "nprofiles": 80,
+  "status": "INFEASIBLE",
+  "branches": 14,
+  "seconds": 0.0510766
+ },
+ {
+  "c": 14,
+  "r": 5,
+  "m": [
+   3,
+   4,
+   7
+  ],
+  "nprofiles": 87,
+  "status": "INFEASIBLE",
+  "branches": 35,
+  "seconds": 0.057963900000000006
+ },
+ {
+  "c": 14,
+  "r": 5,
+  "m": [
+   3,
+   5,
+   6
+  ],
+  "nprofiles": 90,
+  "status": "INFEASIBLE",
+  "branches": 38,
+  "seconds": 0.0587176
+ },
+ {
+  "c": 14,
+  "r": 5,
+  "m": [
+   4,
+   4,
+   6
+  ],
+  "nprofiles": 102,
+  "status": "INFEASIBLE",
+  "branches": 40,
+  "seconds": 0.060671600000000006
+ },
+ {
+  "c": 14,
+  "r": 5,
+  "m": [
+   4,
+   5,
+   5
+  ],
+  "nprofiles": 100,
+  "status": "INFEASIBLE",
+  "branches": 42,
+  "seconds": 0.0667508
+ }
+]

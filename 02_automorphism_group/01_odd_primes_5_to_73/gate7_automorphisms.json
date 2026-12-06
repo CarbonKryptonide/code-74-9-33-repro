@@ -1,0 +1,931 @@
+{
+ "ortools": "9.15.6755",
+ "model": "Choose distinct nonzero column orbits; exactly r singleton and c size-p orbits. XOR=0 on the fixed summand (moving orbit sums are zero there in the nontrivial summands). Each nonzero character has weight between 34 and 70 inclusive. These conditions force dimension 9. For f=3,r=5 fix the pair of omitted fixed points by GL(3,2).",
+ "structural_proofs": {
+  "GL_order": "No nontrivial irreducible summand over F2 fits in dimension 9: ord_p(2)>9.",
+  "length": "A fixed column belongs to a space with 2^f-1 nonzero elements, where f=9-a*ord_p(2). Length must equal p*c+r.",
+  "moving_characters_average": "In the e-dimensional moving character space every moving point is evaluated to one by 2^(e-1) characters. Fixed points contribute zero, so p*c*2^(e-1) >= 34*(2^e-1).",
+  "fixed_cycle_label_Griesmer": "For r<34 the c cycle labels projected to F2^f generate a rank-f binary length-c code of distance at least ceil((34-r)/p). For r=0 all of its weights are even. Apply the Griesmer bound.",
+  "fixed_cycle_label_Hamming": "Apply the disjoint Hamming balls bound to the same projected label code.",
+  "seven_isotypic_lines": "The two equal irreducible modules form GF(8)^2 with scalar action. The projected 7-cycles lie on nine GF(8) lines. A nonzero trace character perpendicular to a given line contributes zero there and four on every other selected orbit, so 4*(c-m_line)>=34 forces m_line<=1 at c=10, impossible.",
+  "prime_coverage": "An automorphism of a projective rank-nine generator acts faithfully by GL(9,2) on its 75 columns. An order-p coordinate permutation has p<=75. Every odd prime from 3 through 73 is tabulated.",
+  "single_moving_block_fixed_sets": "Let F be the 10 fixed points and A,B,C the sets of 5,4,4 fixed labels of the three moving orbit types. Pure moving words force m_i>=4 (2c+2m_i>=34); scalar multiplication cycles the three types. For any nonzero fixed character t, put f=wt_t(F), (a,b,c)=wt_t(A,B,C), s=a+b+c. All four weights f+5s, f+36+s-4a, f+34+s-4b, f+34+s-4c must be even and in [34,70]. No profile has f<3, so F spans. Enumerate F containing the standard basis by adjoining five points, identify equivalent sets by mapping every ordered basis of F to standard form. For each F exhaust all label subsets A,B,C (0 allowed, distinct within each type); XOR(F,A,B,C)=0, B/C interchangeable. Exhaustive GL-reduced finite search in gate7_auto_13.cpp.",
+  "two_moving_blocks_inside_lattice": "Write moving points as pairs over GF(16)=F2[x]/(1+x+x^2+x^3+x^4) and take simultaneous multiplication by x of order 5. One binary fixed label separates the 15 size-five orbits into the inside n1 and outside s=15-n1. Its weight 5*n1 must be even in [34,70], so s=1,3,5,7. Augment the outside orbit subsets by one and use GL(2,16) on 51 orbits for complete equivalence reduction; last level uses character feasibility first. For outside weight d_y, inside length L=5*n1 and unknown half-weight a_y, require 34 <= d_y+2a_y, d_y+L-2a_y <=70, with both weights individually in [34,70]. Inside half-weights form W*x for the 51x51 integer incidence matrix W of half-character-weights on scalar orbits. Recursively enumerate its image modulo 2,4,...,64 within all coordinate domains: eliminate mod two using integer column operations, carry the resulting kernel generators (double pivots and keep even columns) to the next level after dividing by two. Each representative fiber has a single affine residue. Prune by sum(a_y)=64*n1 and 5*sum((L-4a_y)^2)=256*L-L^2 (exact first moment and Parseval for distinct inside columns). For each determined 51-vector expand to all 256 characters and invert Walsh; require 0/1 point multiplicities and no zero. All equivalences, congruences and bounds are integer-exact."
+ },
+ "classes": [
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 1,
+   "fixed_points": 72,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 2,
+   "fixed_points": 69,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 3,
+   "fixed_points": 66,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 4,
+   "fixed_points": 63,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 5,
+   "fixed_points": 60,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 6,
+   "fixed_points": 57,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 7,
+   "fixed_points": 54,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 8,
+   "fixed_points": 51,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 9,
+   "fixed_points": 48,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 10,
+   "fixed_points": 45,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 11,
+   "fixed_points": 42,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 12,
+   "fixed_points": 39,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 13,
+   "fixed_points": 36,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 14,
+   "fixed_points": 33,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 15,
+   "fixed_points": 30,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 16,
+   "fixed_points": 27,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 17,
+   "fixed_points": 24,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 18,
+   "fixed_points": 21,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 19,
+   "fixed_points": 18,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 20,
+   "fixed_points": 15,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 21,
+   "fixed_points": 12,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 22,
+   "fixed_points": 9,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 23,
+   "fixed_points": 6,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 24,
+   "fixed_points": 3,
+   "status": "UNSAT",
+   "proof": "fixed_cycle_label_Griesmer"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 1,
+   "f": 7,
+   "cycles": 25,
+   "fixed_points": 0,
+   "status": "UNSAT",
+   "proof": "fixed_cycle_label_Griesmer"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 15,
+   "fixed_points": 30,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 16,
+   "fixed_points": 27,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 17,
+   "fixed_points": 24,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 18,
+   "fixed_points": 21,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 19,
+   "fixed_points": 18,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 20,
+   "fixed_points": 15,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 21,
+   "fixed_points": 12,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 22,
+   "fixed_points": 9,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 23,
+   "fixed_points": 6,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 24,
+   "fixed_points": 3,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 2,
+   "f": 5,
+   "cycles": 25,
+   "fixed_points": 0,
+   "blocks": [
+    7,
+    7
+   ],
+   "status": "UNRESOLVED_TIMEOUT",
+   "method": "CP-SAT orbit selection",
+   "wall_seconds": 300.0057114,
+   "branches": 130080,
+   "conflicts": 15929,
+   "limit_seconds": 300,
+   "distinct_weight_rows": 191,
+   "boolean_orbits": 191,
+   "provenance": [
+    {
+     "file": "gate7_auto_three_2.json",
+     "sha256": "1fb45ac1b1fe8da2e749add7bfb48b3ab1af2885eb6f77e3521a4ea1835e98aa"
+    },
+    {
+     "file": "gate7_auto.py",
+     "sha256": "32daae53d47fe50b497b11f4aec9a4535389476cfb2fac091b7c0eee75240a2f"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 3,
+   "f": 3,
+   "cycles": 23,
+   "fixed_points": 6,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 3,
+   "f": 3,
+   "cycles": 24,
+   "fixed_points": 3,
+   "status": "UNTESTED",
+   "proof": null
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 3,
+   "f": 3,
+   "cycles": 25,
+   "fixed_points": 0,
+   "blocks": [
+    7,
+    7,
+    7
+   ],
+   "status": "UNRESOLVED_TIMEOUT",
+   "method": "CP-SAT orbit selection",
+   "wall_seconds": 300.0060682,
+   "branches": 47804,
+   "conflicts": 22951,
+   "limit_seconds": 300,
+   "distinct_weight_rows": 175,
+   "boolean_orbits": 175,
+   "provenance": [
+    {
+     "file": "gate7_auto_three_3.json",
+     "sha256": "8b68f31dfcd33abe16daa707d25d1d975281b8bebc2265419ffa1135a78bf898"
+    },
+    {
+     "file": "gate7_auto.py",
+     "sha256": "32daae53d47fe50b497b11f4aec9a4535389476cfb2fac091b7c0eee75240a2f"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "ord2": 2,
+   "moving_multiplicity": 4,
+   "f": 1,
+   "cycles": 25,
+   "fixed_points": 0,
+   "blocks": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "status": "UNRESOLVED_TIMEOUT",
+   "method": "CP-SAT orbit selection",
+   "wall_seconds": 300.00789510000004,
+   "branches": 275497,
+   "conflicts": 17637,
+   "limit_seconds": 300,
+   "distinct_weight_rows": 171,
+   "boolean_orbits": 171,
+   "provenance": [
+    {
+     "file": "gate7_auto_three_4.json",
+     "sha256": "aecdae4ab4fcf31d63bed9c16d65b776951cc6401aac98ee633b1b4f8adc2b12"
+    },
+    {
+     "file": "gate7_auto.py",
+     "sha256": "32daae53d47fe50b497b11f4aec9a4535389476cfb2fac091b7c0eee75240a2f"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 1,
+   "f": 5,
+   "cycles": 9,
+   "fixed_points": 30,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 1,
+   "f": 5,
+   "cycles": 10,
+   "fixed_points": 25,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 1,
+   "f": 5,
+   "cycles": 11,
+   "fixed_points": 20,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 1,
+   "f": 5,
+   "cycles": 12,
+   "fixed_points": 15,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 1,
+   "f": 5,
+   "cycles": 13,
+   "fixed_points": 10,
+   "blocks": [
+    31
+   ],
+   "previous_attempt": {
+    "method": "CP-SAT orbit selection",
+    "wall_seconds": 120.0202684,
+    "branches": 46513,
+    "conflicts": 8577,
+    "limit_seconds": 120.0,
+    "distinct_weight_rows": 127,
+    "boolean_orbits": 127,
+    "status": "UNRESOLVED_TIMEOUT"
+   },
+   "status": "UNSAT",
+   "proof": "single_moving_block_fixed_sets",
+   "provenance": [
+    {
+     "file": "gate7_auto_13.json",
+     "sha256": "e1df5d1f3308c8be766b88b31c69f5461c0d54d5014d3ceb2bd8dea2d8c9100a"
+    },
+    {
+     "file": "gate7_auto_13.cpp",
+     "sha256": "8cbfc8bb6d3ae11edef4319085e44e947b8ccc2c8ca7287fb0c73a974af11a82"
+    }
+   ],
+   "wall_seconds": 11.449622954999995
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 1,
+   "f": 5,
+   "cycles": 14,
+   "fixed_points": 5,
+   "blocks": [
+    31
+   ],
+   "status": "UNSAT",
+   "proof": "For pure moving characters each of three types gives 2c+2m_i, hence m_i>=3. All five unordered integer partitions meet infeasible necessary character moments. Frobenius and scalar multiplication permute the three types as S3.",
+   "projected_multiplicity_subcases": [
+    {
+     "c": 14,
+     "r": 5,
+     "m": [
+      3,
+      3,
+      8
+     ],
+     "nprofiles": 80,
+     "status": "INFEASIBLE",
+     "branches": 14,
+     "seconds": 0.0510766
+    },
+    {
+     "c": 14,
+     "r": 5,
+     "m": [
+      3,
+      4,
+      7
+     ],
+     "nprofiles": 87,
+     "status": "INFEASIBLE",
+     "branches": 35,
+     "seconds": 0.057963900000000006
+    },
+    {
+     "c": 14,
+     "r": 5,
+     "m": [
+      3,
+      5,
+      6
+     ],
+     "nprofiles": 90,
+     "status": "INFEASIBLE",
+     "branches": 38,
+     "seconds": 0.0587176
+    },
+    {
+     "c": 14,
+     "r": 5,
+     "m": [
+      4,
+      4,
+      6
+     ],
+     "nprofiles": 102,
+     "status": "INFEASIBLE",
+     "branches": 40,
+     "seconds": 0.060671600000000006
+    },
+    {
+     "c": 14,
+     "r": 5,
+     "m": [
+      4,
+      5,
+      5
+     ],
+     "nprofiles": 100,
+     "status": "INFEASIBLE",
+     "branches": 42,
+     "seconds": 0.0667508
+    }
+   ],
+   "provenance": [
+    {
+     "file": "gate7_auto_moments.py",
+     "sha256": "1276dec6a85ebaedf99dff4a9e63bbdda92cb95a1f370353a75cbc4ccada9f4e"
+    },
+    {
+     "file": "gate7_auto_moments.json",
+     "sha256": "13410f430925532a238ded7a42b1e9c18246287ba7ac5a49439f55cf1699f592"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 1,
+   "f": 5,
+   "cycles": 15,
+   "fixed_points": 0,
+   "status": "UNSAT",
+   "proof": "fixed_cycle_label_Griesmer"
+  },
+  {
+   "p": 5,
+   "ord2": 4,
+   "moving_multiplicity": 2,
+   "f": 1,
+   "cycles": 15,
+   "fixed_points": 0,
+   "blocks": [
+    31,
+    31
+   ],
+   "status": "UNSAT",
+   "proof": "two_moving_blocks_inside_lattice",
+   "provenance": [
+    {
+     "file": "gate7_auto_15.json",
+     "sha256": "c3475ae67b8d7a3930961874fa901714ec176085f0fd7c2c96aa8bc27f30ba2b"
+    },
+    {
+     "file": "gate7_auto_15.cpp",
+     "sha256": "eb3ba789feaabb9fc4207983cabd430c314d8229532da480b1cfcd17adc343ad"
+    }
+   ],
+   "wall_seconds": 3.2599174609999864
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 2,
+   "fixed_points": 61,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 3,
+   "fixed_points": 54,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 4,
+   "fixed_points": 47,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 5,
+   "fixed_points": 40,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 6,
+   "fixed_points": 33,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 7,
+   "fixed_points": 26,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 8,
+   "fixed_points": 19,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 9,
+   "fixed_points": 12,
+   "status": "UNSAT",
+   "proof": "fixed_cycle_label_Griesmer"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 1,
+   "f": 6,
+   "cycles": 10,
+   "fixed_points": 5,
+   "status": "UNSAT",
+   "proof": "fixed_cycle_label_Griesmer"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 2,
+   "f": 3,
+   "cycles": 10,
+   "fixed_points": 5,
+   "blocks": [
+    11,
+    11
+   ],
+   "status": "UNSAT",
+   "proof": "seven_isotypic_lines"
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 2,
+   "f": 3,
+   "cycles": 10,
+   "fixed_points": 5,
+   "blocks": [
+    11,
+    13
+   ],
+   "status": "UNSAT",
+   "proof": "All mixed-module orbit projections and fixed character profiles exhausted.",
+   "provenance": [
+    {
+     "file": "gate7_auto_seven.py",
+     "sha256": "03f876cd0b8a768b1e4f908b08d71ca75fe59416aa2424982b0b7b69f2fe9aa3"
+    },
+    {
+     "file": "gate7_auto_seven.json",
+     "sha256": "134b916ead42638031bc791c5e4ea4a07ce8261d352aec607ec4007000a82fff"
+    }
+   ],
+   "counts": {
+    "projected_count_vectors": 43758,
+    "pure_moving_pass": 7
+   }
+  },
+  {
+   "p": 7,
+   "ord2": 3,
+   "moving_multiplicity": 3,
+   "f": 0,
+   "status": "UNSAT",
+   "proof": "length"
+  },
+  {
+   "p": 11,
+   "ord2": 10,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 13,
+   "ord2": 12,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 17,
+   "ord2": 8,
+   "moving_multiplicity": 1,
+   "f": 1,
+   "status": "UNSAT",
+   "proof": "length"
+  },
+  {
+   "p": 19,
+   "ord2": 18,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 23,
+   "ord2": 11,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 29,
+   "ord2": 28,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 31,
+   "ord2": 5,
+   "moving_multiplicity": 1,
+   "f": 4,
+   "cycles": 2,
+   "fixed_points": 13,
+   "status": "UNSAT",
+   "proof": "moving_characters_average"
+  },
+  {
+   "p": 37,
+   "ord2": 36,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 73,
+   "ord2": 9,
+   "moving_multiplicity": 1,
+   "f": 0,
+   "status": "UNSAT",
+   "proof": "length"
+  },
+  {
+   "p": 41,
+   "ord2": 20,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 43,
+   "ord2": 14,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 47,
+   "ord2": 23,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 53,
+   "ord2": 52,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 59,
+   "ord2": 58,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 61,
+   "ord2": 60,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 67,
+   "ord2": 66,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  },
+  {
+   "p": 71,
+   "ord2": 35,
+   "status": "UNSAT",
+   "proof": "GL_order"
+  }
+ ],
+ "scope_p3": "All 25-cycle subcases; other cycle counts are listed with elementary bound screening only.",
+ "excluded_all_odd_primes_ge5": true
+}

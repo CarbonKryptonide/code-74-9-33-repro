@@ -1,0 +1,18 @@
+# Structure of a possible weight-70 word
+
+For an even projective binary [75,9,34] code C, let b be a word of weight 70. Let T be its five outside coordinates; let r be the rank of their generator columns. Let K be the kernel of projection to T. Because b is in K, any complement U of <b> in K has dimension k=8−r. For every nonzero u in U, both u and u+b have support inside supp(b), so both have even weights at least 34 and their weights sum to 70. Their weights are therefore 34 and 36. In a basis of U, let n_v be the number of the 70 columns of label v in F₂^k. All nonzero Walsh coefficients of n have absolute value 2. Parseval gives
+`sum n_v^2 = (70^2 + 4(2^k−1))/2^k = 4 + 4896/2^k.`
+
+Projectivity gives five distinct nonzero columns on T and hence r≥3. At r=3 (k=5), the right side is 157. However, among 32 nonnegative integers summing to 70 the minimum square sum is 158 (26 twos and six threes). Thus r is either 4 or 5.
+
+* r=4: The required square sum is 310, the minimum for 16 integers summing to 70. There are ten 4s and six 5s. The six labels of multiplicity 5 form a (16,6,2) difference set: the indicator has all nonzero Fourier coefficients of magnitude 2, so inversion of its squared Fourier transform gives two ordered differences at every nonzero vector.
+* r=5: Write n_v=9+d_v. The square sum gives sum d_v²=4 and sum d_v=−2. Either one d equals −2, or one equals +1 and three equal −1. In the latter case their four locations sum to zero: for each character, the four signed summands must have sum ±2, equivalently an odd number of minus signs. Their product equals minus the character evaluated at the sum of the four locations, so that sum is zero. The four distinct labels thus form an affine plane.
+
+`node verify-weight70.js` independently enumerates Fourier sign choices for r=4 and r=5 and verifies these profiles. These are necessary restrictions, not an exclusion of weight 70 in general.
+
+## Restriction in the presence of an order-three automorphism
+
+For an order-three automorphism, let c be its number of 3-cycles, f=75−3c its number of fixed coordinates and e the dimension of its complement over F₄. A mixed word from a nonzero complementary word zero on z triple cycles and a fixed word of moving weight w and stationary weight s has weight `2(c−z)+s−w+4u`, where u≤z is its fixed-word weight on the z cycles. Since (c−z≥17) for the nonzero complementary word, its mixed weight is at most (2c+2z+f≤c+41≤66). Hence b must itself be fixed by the automorphism. Its outside set T contains ε∈{0,1} complete triple cycles. Every moving coordinate of the complementary code is nonzero as a map onto F₄: a zero would give three equal generator columns, contradicting projectivity. Thus the shortening K contains a complementary subspace of binary dimension 2(e−ε), disjoint from <b>. It follows that
+`2(e−ε)≤8−r≤4.`
+
+Consequences: e≥4 forbids weight 70. If e=3 and weight 70 exists, then r=4 and ε=1. The complementary Griesmer bound at quaternary minimum distance ≥17 implies c≥24. At c=25, there is no fixed word of weight 70 (its weight is three times its moving weight), leaving only c=24. In this case b is 1 at one of the three stationary coordinates and at 23 moving cycles. For e=3 the columns on moving cycles correspond to points in PG(2,4), with every line multiplicity z≤7. The triple cycle outside b is at a point P. Mixed distance for the pair using b forces z≥6 on each of the five lines through P. Their sum is 24+4m(P)≤32, so m(P)=2 and the five line weights are 6,6,6,7,7. Thus the unique possible e=3 branch for a weight-70 word has c=24 and this double-point pencil. The result does not say that pencil is realizable.

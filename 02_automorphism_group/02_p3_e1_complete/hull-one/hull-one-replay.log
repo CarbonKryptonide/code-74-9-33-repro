@@ -1,0 +1,4 @@
+J=-16: all 1 integer branches (7 through 7) contradicted
+J=0: all 5 integer branches (6 through 10) contradicted
+J=16: direct exact contradiction
+Exact checks passed: 77 bins, 30 signed bounds.

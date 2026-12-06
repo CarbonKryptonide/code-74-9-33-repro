@@ -1,0 +1,249 @@
+{
+  "raw": 1755904,
+  "valid": 1456,
+  "reps": 9,
+  "profiles": 13,
+  "aggregate": {
+    "numSystems": 117,
+    "searched": 59,
+    "nodesTotal": 23779,
+    "timeouts": 0,
+    "solutions": 0
+  },
+  "cases": [
+    {
+      "ns": [
+        1,
+        0,
+        0,
+        0,
+        6,
+        6,
+        6,
+        5
+      ],
+      "numSystems": 9,
+      "searched": 0,
+      "nodesTotal": 0,
+      "maxNodes": 0,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        1,
+        0,
+        0,
+        5,
+        7,
+        6,
+        5
+      ],
+      "numSystems": 9,
+      "searched": 4,
+      "nodesTotal": 390,
+      "maxNodes": 219,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        1,
+        0,
+        0,
+        6,
+        6,
+        5,
+        6
+      ],
+      "numSystems": 9,
+      "searched": 1,
+      "nodesTotal": 969,
+      "maxNodes": 969,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        1,
+        0,
+        0,
+        6,
+        6,
+        7,
+        4
+      ],
+      "numSystems": 9,
+      "searched": 7,
+      "nodesTotal": 436,
+      "maxNodes": 133,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        1,
+        0,
+        0,
+        7,
+        5,
+        6,
+        5
+      ],
+      "numSystems": 9,
+      "searched": 6,
+      "nodesTotal": 394,
+      "maxNodes": 177,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        1,
+        0,
+        5,
+        6,
+        7,
+        5
+      ],
+      "numSystems": 9,
+      "searched": 4,
+      "nodesTotal": 390,
+      "maxNodes": 219,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        1,
+        0,
+        6,
+        5,
+        6,
+        6
+      ],
+      "numSystems": 9,
+      "searched": 1,
+      "nodesTotal": 969,
+      "maxNodes": 969,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        1,
+        0,
+        6,
+        7,
+        6,
+        4
+      ],
+      "numSystems": 9,
+      "searched": 7,
+      "nodesTotal": 436,
+      "maxNodes": 133,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        1,
+        0,
+        7,
+        6,
+        5,
+        5
+      ],
+      "numSystems": 9,
+      "searched": 6,
+      "nodesTotal": 394,
+      "maxNodes": 177,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        0,
+        1,
+        5,
+        6,
+        6,
+        6
+      ],
+      "numSystems": 9,
+      "searched": 5,
+      "nodesTotal": 7044,
+      "maxNodes": 5957,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        0,
+        1,
+        6,
+        5,
+        7,
+        5
+      ],
+      "numSystems": 9,
+      "searched": 5,
+      "nodesTotal": 4442,
+      "maxNodes": 3071,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        0,
+        1,
+        6,
+        7,
+        5,
+        5
+      ],
+      "numSystems": 9,
+      "searched": 5,
+      "nodesTotal": 4442,
+      "maxNodes": 3071,
+      "timeouts": [],
+      "solutions": []
+    },
+    {
+      "ns": [
+        0,
+        0,
+        0,
+        1,
+        7,
+        6,
+        6,
+        4
+      ],
+      "numSystems": 9,
+      "searched": 8,
+      "nodesTotal": 3473,
+      "maxNodes": 1130,
+      "timeouts": [],
+      "solutions": []
+    }
+  ]
+}

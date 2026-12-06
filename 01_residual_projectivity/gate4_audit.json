@@ -1,0 +1,80 @@
+{
+  "verdict": "UNSAT",
+  "seeds": [
+    {
+      "seed": "cyclic-D40-01",
+      "normalized": 668,
+      "orbits": 168,
+      "fresh": 160,
+      "reused": 8,
+      "unresolved": 0,
+      "attempt_statuses": {
+        "UNSAT": 160
+      },
+      "solver_cpu_seconds": 185.95667799999998,
+      "median_decisive_fresh_wall_seconds": 1.1937707644999982,
+      "longest_decisive_fresh_wall_seconds": 3.1018147240000005
+    },
+    {
+      "seed": "cyclic-D40-02",
+      "normalized": 833,
+      "orbits": 833,
+      "fresh": 822,
+      "reused": 11,
+      "unresolved": 0,
+      "attempt_statuses": {
+        "UNSAT": 822
+      },
+      "solver_cpu_seconds": 288.28370499999966,
+      "median_decisive_fresh_wall_seconds": 0.2987192470000011,
+      "longest_decisive_fresh_wall_seconds": 1.723832986000005
+    },
+    {
+      "seed": "cyclic-D40-03",
+      "normalized": 844,
+      "orbits": 39,
+      "fresh": 31,
+      "reused": 8,
+      "unresolved": 0,
+      "attempt_statuses": {
+        "UNSAT": 31
+      },
+      "solver_cpu_seconds": 37.378156000000004,
+      "median_decisive_fresh_wall_seconds": 1.0881131229999994,
+      "longest_decisive_fresh_wall_seconds": 2.7657960999999993
+    },
+    {
+      "seed": "cyclic-D40-04",
+      "normalized": 1334,
+      "orbits": 1334,
+      "fresh": 1325,
+      "reused": 9,
+      "unresolved": 0,
+      "attempt_statuses": {
+        "UNSAT": 1325
+      },
+      "solver_cpu_seconds": 500.5591510000005,
+      "median_decisive_fresh_wall_seconds": 0.31679685199999597,
+      "longest_decisive_fresh_wall_seconds": 1.8269017669999954
+    }
+  ],
+  "fresh_attempt_statuses": {
+    "UNSAT": 2338
+  },
+  "missing": 0,
+  "unresolved": 0,
+  "solver_cpu_seconds": 1012.17769,
+  "batch_wall_seconds": 110.723234856,
+  "batch_elapsed_including_pauses_seconds": 243.822493,
+  "first_session_interrupted": true,
+  "active_time_basis": [
+    "UTC span of committed records, excluding startup and unmeasured interruption tail",
+    "monotonic process timer"
+  ],
+  "generation": {
+    "wall_seconds": 10.206765376,
+    "cpu_seconds": 10.147488,
+    "command": "python3 -B gate4_manifest.py"
+  },
+  "solver_sha256": "91b238690df9a7310e454ad9ada95063df572803abe8ca6c1e784fecf6134802"
+}

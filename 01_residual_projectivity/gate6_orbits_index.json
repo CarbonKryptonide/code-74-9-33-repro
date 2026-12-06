@@ -1,0 +1,1964 @@
+{
+  "catalog_classes": 172,
+  "seed_ids": [
+    "cyclic-D40-01",
+    "cyclic-D40-02",
+    "cyclic-D40-03",
+    "cyclic-D40-04",
+    "explicit-05",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035",
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042",
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050",
+    "S051",
+    "S052",
+    "S053",
+    "S054",
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S060",
+    "S061",
+    "S062",
+    "S063",
+    "S064",
+    "S065",
+    "S066",
+    "S067",
+    "S068",
+    "S069",
+    "S070",
+    "S071",
+    "S072",
+    "S073",
+    "S074",
+    "S075",
+    "S076",
+    "S077",
+    "S078",
+    "S079",
+    "S080",
+    "S081",
+    "S082",
+    "S083",
+    "S084",
+    "S085",
+    "S086",
+    "S087",
+    "S088",
+    "S089",
+    "S090",
+    "S091",
+    "S092",
+    "S093",
+    "S094",
+    "S095",
+    "S096",
+    "S097",
+    "S098",
+    "S099",
+    "S100",
+    "S101",
+    "S102",
+    "S103",
+    "S104",
+    "S105",
+    "S106",
+    "S107",
+    "S108",
+    "S109",
+    "S110",
+    "S111",
+    "S112",
+    "S113",
+    "S114",
+    "S115",
+    "S116",
+    "S117",
+    "S118",
+    "S119",
+    "S120",
+    "S121",
+    "S122",
+    "S123",
+    "S124",
+    "S125",
+    "S126",
+    "S127",
+    "S128",
+    "S129",
+    "S130",
+    "S131",
+    "S132",
+    "S133",
+    "S134",
+    "S135",
+    "S136",
+    "S137",
+    "S138",
+    "S139",
+    "S140",
+    "S141",
+    "S142",
+    "S143",
+    "S144",
+    "S145",
+    "S146",
+    "S147",
+    "S148",
+    "S149",
+    "S150",
+    "S151",
+    "S152",
+    "S153",
+    "S154",
+    "S155",
+    "S156",
+    "S157",
+    "S158",
+    "S159",
+    "S160",
+    "S161",
+    "S162",
+    "S163",
+    "S164",
+    "S165",
+    "S166",
+    "S167",
+    "S168",
+    "S169",
+    "S170",
+    "S171",
+    "S172"
+  ],
+  "seeds": [
+    {
+      "seed_id": "cyclic-D40-01",
+      "normalized_extensions": 668,
+      "exact_orbits": 168,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "2": 2,
+        "4": 166
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "cyclic-D40-02",
+      "normalized_extensions": 833,
+      "exact_orbits": 833,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 833
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "cyclic-D40-03",
+      "normalized_extensions": 844,
+      "exact_orbits": 39,
+      "automorphism_order": 24,
+      "orbit_size_histogram": {
+        "8": 2,
+        "12": 5,
+        "24": 32
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "cyclic-D40-04",
+      "normalized_extensions": 1334,
+      "exact_orbits": 1334,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1334
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "explicit-05",
+      "normalized_extensions": 1620,
+      "exact_orbits": 28,
+      "automorphism_order": 60,
+      "orbit_size_histogram": {
+        "30": 2,
+        "60": 26
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S006",
+      "normalized_extensions": 795,
+      "exact_orbits": 273,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 12,
+        "3": 261
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S007",
+      "normalized_extensions": 1371,
+      "exact_orbits": 1371,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1371
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S008",
+      "normalized_extensions": 1281,
+      "exact_orbits": 431,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 6,
+        "3": 425
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S009",
+      "normalized_extensions": 546,
+      "exact_orbits": 50,
+      "automorphism_order": 12,
+      "orbit_size_histogram": {
+        "6": 9,
+        "12": 41
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S010",
+      "normalized_extensions": 1950,
+      "exact_orbits": 1950,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1950
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S011",
+      "normalized_extensions": 1990,
+      "exact_orbits": 1990,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1990
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S012",
+      "normalized_extensions": 1897,
+      "exact_orbits": 1897,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1897
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S013",
+      "normalized_extensions": 1957,
+      "exact_orbits": 1957,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1957
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S014",
+      "normalized_extensions": 3022,
+      "exact_orbits": 3022,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3022
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S015",
+      "normalized_extensions": 1658,
+      "exact_orbits": 1658,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1658
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S016",
+      "normalized_extensions": 1524,
+      "exact_orbits": 1524,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1524
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S017",
+      "normalized_extensions": 1908,
+      "exact_orbits": 1908,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1908
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S018",
+      "normalized_extensions": 1666,
+      "exact_orbits": 1666,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1666
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S019",
+      "normalized_extensions": 1353,
+      "exact_orbits": 1353,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1353
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S020",
+      "normalized_extensions": 913,
+      "exact_orbits": 913,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 913
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S021",
+      "normalized_extensions": 2471,
+      "exact_orbits": 2471,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2471
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S022",
+      "normalized_extensions": 2489,
+      "exact_orbits": 2489,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2489
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S023",
+      "normalized_extensions": 2454,
+      "exact_orbits": 2454,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2454
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S024",
+      "normalized_extensions": 2546,
+      "exact_orbits": 2546,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2546
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S025",
+      "normalized_extensions": 2551,
+      "exact_orbits": 2551,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2551
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S026",
+      "normalized_extensions": 2498,
+      "exact_orbits": 2498,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2498
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S027",
+      "normalized_extensions": 2484,
+      "exact_orbits": 2484,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2484
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S028",
+      "normalized_extensions": 2538,
+      "exact_orbits": 2538,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2538
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S029",
+      "normalized_extensions": 3090,
+      "exact_orbits": 1034,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 6,
+        "3": 1028
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S030",
+      "normalized_extensions": 3929,
+      "exact_orbits": 3929,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3929
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S031",
+      "normalized_extensions": 4062,
+      "exact_orbits": 4062,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4062
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S032",
+      "normalized_extensions": 4084,
+      "exact_orbits": 4084,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4084
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S033",
+      "normalized_extensions": 4033,
+      "exact_orbits": 4033,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4033
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S034",
+      "normalized_extensions": 1271,
+      "exact_orbits": 1271,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1271
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S035",
+      "normalized_extensions": 4032,
+      "exact_orbits": 4032,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4032
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S036",
+      "normalized_extensions": 4054,
+      "exact_orbits": 4054,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4054
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S037",
+      "normalized_extensions": 2444,
+      "exact_orbits": 2444,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2444
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S038",
+      "normalized_extensions": 2566,
+      "exact_orbits": 2566,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2566
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S039",
+      "normalized_extensions": 4002,
+      "exact_orbits": 4002,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4002
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S040",
+      "normalized_extensions": 3958,
+      "exact_orbits": 3958,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3958
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S041",
+      "normalized_extensions": 2462,
+      "exact_orbits": 2462,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2462
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S042",
+      "normalized_extensions": 2517,
+      "exact_orbits": 2517,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2517
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S043",
+      "normalized_extensions": 3768,
+      "exact_orbits": 1260,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 6,
+        "3": 1254
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S044",
+      "normalized_extensions": 1590,
+      "exact_orbits": 1590,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1590
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S045",
+      "normalized_extensions": 4031,
+      "exact_orbits": 4031,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4031
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S046",
+      "normalized_extensions": 3978,
+      "exact_orbits": 3978,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3978
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S047",
+      "normalized_extensions": 1706,
+      "exact_orbits": 1706,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1706
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S048",
+      "normalized_extensions": 1216,
+      "exact_orbits": 1216,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1216
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S049",
+      "normalized_extensions": 1355,
+      "exact_orbits": 455,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 5,
+        "3": 450
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S050",
+      "normalized_extensions": 2444,
+      "exact_orbits": 2444,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2444
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S051",
+      "normalized_extensions": 2337,
+      "exact_orbits": 2337,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2337
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S052",
+      "normalized_extensions": 2371,
+      "exact_orbits": 2371,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2371
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S053",
+      "normalized_extensions": 2481,
+      "exact_orbits": 2481,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2481
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S054",
+      "normalized_extensions": 979,
+      "exact_orbits": 331,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 7,
+        "3": 324
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S055",
+      "normalized_extensions": 1708,
+      "exact_orbits": 1708,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1708
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S056",
+      "normalized_extensions": 1673,
+      "exact_orbits": 559,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 2,
+        "3": 557
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S057",
+      "normalized_extensions": 4021,
+      "exact_orbits": 4021,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4021
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S058",
+      "normalized_extensions": 3957,
+      "exact_orbits": 3957,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3957
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S059",
+      "normalized_extensions": 3943,
+      "exact_orbits": 3943,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3943
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S060",
+      "normalized_extensions": 3968,
+      "exact_orbits": 3968,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3968
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S061",
+      "normalized_extensions": 4022,
+      "exact_orbits": 4022,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4022
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S062",
+      "normalized_extensions": 2525,
+      "exact_orbits": 2525,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2525
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S063",
+      "normalized_extensions": 2564,
+      "exact_orbits": 2564,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2564
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S064",
+      "normalized_extensions": 819,
+      "exact_orbits": 819,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 819
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S065",
+      "normalized_extensions": 867,
+      "exact_orbits": 146,
+      "automorphism_order": 6,
+      "orbit_size_histogram": {
+        "3": 3,
+        "6": 143
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S066",
+      "normalized_extensions": 3987,
+      "exact_orbits": 3987,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3987
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S067",
+      "normalized_extensions": 3927,
+      "exact_orbits": 3927,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3927
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S068",
+      "normalized_extensions": 2654,
+      "exact_orbits": 1338,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 22,
+        "2": 1316
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S069",
+      "normalized_extensions": 2592,
+      "exact_orbits": 2592,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2592
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S070",
+      "normalized_extensions": 2519,
+      "exact_orbits": 2519,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2519
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S071",
+      "normalized_extensions": 2537,
+      "exact_orbits": 2537,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2537
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S072",
+      "normalized_extensions": 2652,
+      "exact_orbits": 2652,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2652
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S073",
+      "normalized_extensions": 1542,
+      "exact_orbits": 1542,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1542
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S074",
+      "normalized_extensions": 4047,
+      "exact_orbits": 4047,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4047
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S075",
+      "normalized_extensions": 1686,
+      "exact_orbits": 1686,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1686
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S076",
+      "normalized_extensions": 2505,
+      "exact_orbits": 2505,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2505
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S077",
+      "normalized_extensions": 2434,
+      "exact_orbits": 2434,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2434
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S078",
+      "normalized_extensions": 1605,
+      "exact_orbits": 1605,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1605
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S079",
+      "normalized_extensions": 1673,
+      "exact_orbits": 1673,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1673
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S080",
+      "normalized_extensions": 1816,
+      "exact_orbits": 1816,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1816
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S081",
+      "normalized_extensions": 1741,
+      "exact_orbits": 1741,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1741
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S082",
+      "normalized_extensions": 971,
+      "exact_orbits": 971,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 971
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S083",
+      "normalized_extensions": 1325,
+      "exact_orbits": 1325,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1325
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S084",
+      "normalized_extensions": 1617,
+      "exact_orbits": 1617,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1617
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S085",
+      "normalized_extensions": 983,
+      "exact_orbits": 983,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 983
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S086",
+      "normalized_extensions": 1633,
+      "exact_orbits": 1633,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1633
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S087",
+      "normalized_extensions": 2554,
+      "exact_orbits": 2554,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2554
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S088",
+      "normalized_extensions": 1684,
+      "exact_orbits": 1684,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1684
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S089",
+      "normalized_extensions": 1747,
+      "exact_orbits": 1747,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1747
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S090",
+      "normalized_extensions": 1380,
+      "exact_orbits": 696,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 12,
+        "2": 684
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S091",
+      "normalized_extensions": 1640,
+      "exact_orbits": 1640,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1640
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S092",
+      "normalized_extensions": 998,
+      "exact_orbits": 998,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 998
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S093",
+      "normalized_extensions": 1702,
+      "exact_orbits": 1702,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1702
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S094",
+      "normalized_extensions": 1695,
+      "exact_orbits": 856,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 17,
+        "2": 839
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S095",
+      "normalized_extensions": 973,
+      "exact_orbits": 973,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 973
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S096",
+      "normalized_extensions": 1762,
+      "exact_orbits": 887,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 12,
+        "2": 875
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S097",
+      "normalized_extensions": 2575,
+      "exact_orbits": 2575,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2575
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S098",
+      "normalized_extensions": 2497,
+      "exact_orbits": 2497,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2497
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S099",
+      "normalized_extensions": 2458,
+      "exact_orbits": 2458,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2458
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S100",
+      "normalized_extensions": 2493,
+      "exact_orbits": 2493,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2493
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S101",
+      "normalized_extensions": 1327,
+      "exact_orbits": 668,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 9,
+        "2": 659
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S102",
+      "normalized_extensions": 1330,
+      "exact_orbits": 1330,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1330
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S103",
+      "normalized_extensions": 2537,
+      "exact_orbits": 2537,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2537
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S104",
+      "normalized_extensions": 2502,
+      "exact_orbits": 2502,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2502
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S105",
+      "normalized_extensions": 2535,
+      "exact_orbits": 2535,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2535
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S106",
+      "normalized_extensions": 2531,
+      "exact_orbits": 2531,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2531
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S107",
+      "normalized_extensions": 2505,
+      "exact_orbits": 2505,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2505
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S108",
+      "normalized_extensions": 1943,
+      "exact_orbits": 973,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 3,
+        "2": 970
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S109",
+      "normalized_extensions": 2167,
+      "exact_orbits": 2167,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2167
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S110",
+      "normalized_extensions": 2552,
+      "exact_orbits": 2552,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2552
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S111",
+      "normalized_extensions": 2557,
+      "exact_orbits": 2557,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2557
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S112",
+      "normalized_extensions": 2498,
+      "exact_orbits": 1255,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 12,
+        "2": 1243
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S113",
+      "normalized_extensions": 2570,
+      "exact_orbits": 657,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "2": 29,
+        "4": 628
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S114",
+      "normalized_extensions": 2507,
+      "exact_orbits": 2507,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2507
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S115",
+      "normalized_extensions": 2584,
+      "exact_orbits": 1307,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 30,
+        "2": 1277
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S116",
+      "normalized_extensions": 2455,
+      "exact_orbits": 1231,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 7,
+        "2": 1224
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S117",
+      "normalized_extensions": 2936,
+      "exact_orbits": 251,
+      "automorphism_order": 12,
+      "orbit_size_histogram": {
+        "4": 2,
+        "6": 10,
+        "12": 239
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S118",
+      "normalized_extensions": 3008,
+      "exact_orbits": 760,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "2": 16,
+        "4": 744
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S119",
+      "normalized_extensions": 1981,
+      "exact_orbits": 510,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "1": 1,
+        "2": 28,
+        "4": 481
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S120",
+      "normalized_extensions": 2931,
+      "exact_orbits": 1485,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 39,
+        "2": 1446
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S121",
+      "normalized_extensions": 2765,
+      "exact_orbits": 2765,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2765
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S122",
+      "normalized_extensions": 2003,
+      "exact_orbits": 2003,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2003
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S123",
+      "normalized_extensions": 2399,
+      "exact_orbits": 1208,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 17,
+        "2": 1191
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S124",
+      "normalized_extensions": 2264,
+      "exact_orbits": 2264,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2264
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S125",
+      "normalized_extensions": 2573,
+      "exact_orbits": 1294,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 15,
+        "2": 1279
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S126",
+      "normalized_extensions": 2510,
+      "exact_orbits": 1261,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 12,
+        "2": 1249
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S127",
+      "normalized_extensions": 2036,
+      "exact_orbits": 517,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "2": 16,
+        "4": 501
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S128",
+      "normalized_extensions": 2189,
+      "exact_orbits": 1100,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 11,
+        "2": 1089
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S129",
+      "normalized_extensions": 2614,
+      "exact_orbits": 2614,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2614
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S130",
+      "normalized_extensions": 2023,
+      "exact_orbits": 510,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "1": 3,
+        "2": 4,
+        "4": 503
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S131",
+      "normalized_extensions": 1956,
+      "exact_orbits": 1956,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1956
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S132",
+      "normalized_extensions": 2170,
+      "exact_orbits": 1088,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 6,
+        "2": 1082
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S133",
+      "normalized_extensions": 2061,
+      "exact_orbits": 1032,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 3,
+        "2": 1029
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S134",
+      "normalized_extensions": 4036,
+      "exact_orbits": 4036,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4036
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S135",
+      "normalized_extensions": 3944,
+      "exact_orbits": 3944,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3944
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S136",
+      "normalized_extensions": 2332,
+      "exact_orbits": 593,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "2": 20,
+        "4": 573
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S137",
+      "normalized_extensions": 2756,
+      "exact_orbits": 922,
+      "automorphism_order": 3,
+      "orbit_size_histogram": {
+        "1": 5,
+        "3": 917
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S138",
+      "normalized_extensions": 1794,
+      "exact_orbits": 900,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 6,
+        "2": 894
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S139",
+      "normalized_extensions": 2578,
+      "exact_orbits": 2578,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 2578
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S140",
+      "normalized_extensions": 3010,
+      "exact_orbits": 1508,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 6,
+        "2": 1502
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S141",
+      "normalized_extensions": 1396,
+      "exact_orbits": 701,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 6,
+        "2": 695
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S142",
+      "normalized_extensions": 2211,
+      "exact_orbits": 1115,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 19,
+        "2": 1096
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S143",
+      "normalized_extensions": 1999,
+      "exact_orbits": 1004,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 9,
+        "2": 995
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S144",
+      "normalized_extensions": 1082,
+      "exact_orbits": 542,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 2,
+        "2": 540
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S145",
+      "normalized_extensions": 2586,
+      "exact_orbits": 1295,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 4,
+        "2": 1291
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S146",
+      "normalized_extensions": 1718,
+      "exact_orbits": 443,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "2": 27,
+        "4": 416
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S147",
+      "normalized_extensions": 4015,
+      "exact_orbits": 4015,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4015
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S148",
+      "normalized_extensions": 4070,
+      "exact_orbits": 4070,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4070
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S149",
+      "normalized_extensions": 4089,
+      "exact_orbits": 4089,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4089
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S150",
+      "normalized_extensions": 3888,
+      "exact_orbits": 3888,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3888
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S151",
+      "normalized_extensions": 3959,
+      "exact_orbits": 3959,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3959
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S152",
+      "normalized_extensions": 4037,
+      "exact_orbits": 4037,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4037
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S153",
+      "normalized_extensions": 4093,
+      "exact_orbits": 4093,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4093
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S154",
+      "normalized_extensions": 4223,
+      "exact_orbits": 4223,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4223
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S155",
+      "normalized_extensions": 3990,
+      "exact_orbits": 3990,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3990
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S156",
+      "normalized_extensions": 4207,
+      "exact_orbits": 4207,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4207
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S157",
+      "normalized_extensions": 4078,
+      "exact_orbits": 4078,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4078
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S158",
+      "normalized_extensions": 4361,
+      "exact_orbits": 1091,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "1": 1,
+        "4": 1090
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S159",
+      "normalized_extensions": 3813,
+      "exact_orbits": 3813,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3813
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S160",
+      "normalized_extensions": 2514,
+      "exact_orbits": 151,
+      "automorphism_order": 18,
+      "orbit_size_histogram": {
+        "3": 4,
+        "6": 3,
+        "9": 12,
+        "18": 132
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S161",
+      "normalized_extensions": 3785,
+      "exact_orbits": 161,
+      "automorphism_order": 24,
+      "orbit_size_histogram": {
+        "3": 1,
+        "6": 1,
+        "8": 1,
+        "12": 2,
+        "24": 156
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S162",
+      "normalized_extensions": 3588,
+      "exact_orbits": 107,
+      "automorphism_order": 36,
+      "orbit_size_histogram": {
+        "6": 1,
+        "12": 3,
+        "18": 9,
+        "36": 94
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S163",
+      "normalized_extensions": 2676,
+      "exact_orbits": 679,
+      "automorphism_order": 4,
+      "orbit_size_histogram": {
+        "2": 20,
+        "4": 659
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S164",
+      "normalized_extensions": 4053,
+      "exact_orbits": 4053,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4053
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S165",
+      "normalized_extensions": 3930,
+      "exact_orbits": 3930,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3930
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S166",
+      "normalized_extensions": 4022,
+      "exact_orbits": 4022,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 4022
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S167",
+      "normalized_extensions": 3937,
+      "exact_orbits": 3937,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 3937
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S168",
+      "normalized_extensions": 2522,
+      "exact_orbits": 1261,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "2": 1261
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S169",
+      "normalized_extensions": 1327,
+      "exact_orbits": 667,
+      "automorphism_order": 2,
+      "orbit_size_histogram": {
+        "1": 7,
+        "2": 660
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S170",
+      "normalized_extensions": 1674,
+      "exact_orbits": 1674,
+      "automorphism_order": 1,
+      "orbit_size_histogram": {
+        "1": 1674
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S171",
+      "normalized_extensions": 2700,
+      "exact_orbits": 137,
+      "automorphism_order": 20,
+      "orbit_size_histogram": {
+        "10": 4,
+        "20": 133
+      },
+      "status": "complete"
+    },
+    {
+      "seed_id": "S172",
+      "normalized_extensions": 2280,
+      "exact_orbits": 286,
+      "automorphism_order": 8,
+      "orbit_size_histogram": {
+        "4": 2,
+        "8": 284
+      },
+      "status": "complete"
+    }
+  ],
+  "normalized_extensions": 427384,
+  "exact_orbits": 352797
+}

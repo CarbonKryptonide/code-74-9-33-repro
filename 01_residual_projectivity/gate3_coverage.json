@@ -1,0 +1,205 @@
+{
+  "r47": {
+    "input_record": "gate2_sample.json: codes[46]",
+    "columns": [
+      1,
+      2,
+      4,
+      8,
+      11,
+      12,
+      16,
+      21,
+      22,
+      31,
+      32,
+      41,
+      48,
+      49,
+      55,
+      64,
+      65,
+      88,
+      91,
+      93,
+      98,
+      103,
+      109,
+      115,
+      128,
+      134,
+      152,
+      165,
+      170,
+      172,
+      187,
+      190,
+      197,
+      202,
+      207,
+      210,
+      212,
+      224,
+      238,
+      246,
+      249
+    ],
+    "parity_column": 128,
+    "even_subcode_seed": "cyclic-D40-03",
+    "weight_enumerator": {
+      "0": 1,
+      "17": 30,
+      "18": 57,
+      "19": 19,
+      "20": 27,
+      "21": 38,
+      "22": 32,
+      "23": 11,
+      "24": 3,
+      "25": 26,
+      "26": 6,
+      "27": 1,
+      "28": 1,
+      "29": 2,
+      "31": 1,
+      "34": 1
+    },
+    "matched_primary_report": "gate2-report.json: benchmark.per_code[id=R47], benchmark.R47_retry",
+    "matched_raw": [
+      "gate2_benchmark.json",
+      "gate2_benchmark_r47_retry.json"
+    ],
+    "original_runs": [
+      {
+        "mod16": 1288892416,
+        "mod32_checks": 6757927,
+        "spectrum_count": 7342,
+        "third_value_spectra": 2043,
+        "status": "TIMEOUT",
+        "counts_exhaustive": false,
+        "cpu_seconds": 28.765479,
+        "wall_seconds": 28.911395099989022,
+        "minimum_energy": 13312,
+        "cap_s": 30,
+        "joint_pass_fraction": 0.005243204875836588
+      },
+      {
+        "mod16": 3665293312,
+        "mod32_checks": 16783561,
+        "spectrum_count": 17992,
+        "third_value_spectra": 4922,
+        "status": "TIMEOUT",
+        "counts_exhaustive": false,
+        "cpu_seconds": 86.38694,
+        "wall_seconds": 87.25485719999415,
+        "minimum_energy": 13312,
+        "cap_s": 90,
+        "joint_pass_fraction": 0.0045790499071524235
+      }
+    ],
+    "measurement": "mod16 increments on entry to a complete free16 affine evaluation, including the periodic deadline test, before joint_bound. mod32_checks counts joint_bound passes en route to the mod32 solver. Minimum energy in both archived runs is over visited spectra."
+  },
+  "track_B": {
+    "published_seed_classes": 172,
+    "eligible_seed_requirements": "even [40,7,18], zero-free and nonzero column multiplicities at most two",
+    "verified_local_seed_matrices": 4,
+    "local_seed_location": "gate2_sample.json: seeds (remove the appended zero)",
+    "complete_seed_matrix_catalog_available_here": false,
+    "seeds": [
+      {
+        "id": "cyclic-D40-01",
+        "normalized_extensions": 668,
+        "exact_classes": 168,
+        "status": "complete",
+        "automorphism_order": 4,
+        "seed_even_weight_enumerator": {
+          "0": 1,
+          "18": 58,
+          "20": 26,
+          "22": 30,
+          "24": 5,
+          "26": 7,
+          "34": 1
+        }
+      },
+      {
+        "id": "cyclic-D40-02",
+        "normalized_extensions": 833,
+        "exact_classes": 833,
+        "status": "complete",
+        "automorphism_order": 1,
+        "seed_even_weight_enumerator": {
+          "0": 1,
+          "18": 54,
+          "20": 37,
+          "22": 22,
+          "24": 6,
+          "26": 4,
+          "28": 3,
+          "32": 1
+        }
+      },
+      {
+        "id": "cyclic-D40-03",
+        "normalized_extensions": 844,
+        "exact_classes": 39,
+        "status": "complete",
+        "automorphism_order": 24,
+        "seed_even_weight_enumerator": {
+          "0": 1,
+          "18": 57,
+          "20": 27,
+          "22": 32,
+          "24": 3,
+          "26": 6,
+          "28": 1,
+          "34": 1
+        }
+      },
+      {
+        "id": "cyclic-D40-04",
+        "normalized_extensions": 1334,
+        "exact_classes": 1334,
+        "status": "complete",
+        "automorphism_order": 1,
+        "seed_even_weight_enumerator": {
+          "0": 1,
+          "18": 56,
+          "20": 35,
+          "22": 18,
+          "24": 10,
+          "26": 6,
+          "28": 1,
+          "32": 1
+        }
+      }
+    ],
+    "local_classes": 2374,
+    "paper_count_all_dual_distance_two_42_8_18": 352798,
+    "target_family": "even zero-free parity parents with exactly one repeated pair, giving one projective residual per equivalence class",
+    "seed_source_papers": [
+      "https://doi.org/10.1016/S0012-365X(00)00125-4",
+      "https://www.mdpi.com/2227-7390/13/15/2491"
+    ],
+    "parent_source_paper": "https://arxiv.org/html/1907.10363",
+    "archive_index_checks": [
+      {
+        "record": "https://zenodo.org/records/16419741",
+        "entries_checked": 46,
+        "binary_40_7_18_file": false
+      },
+      {
+        "record": "https://zenodo.org/records/3957236",
+        "entries_checked": 526,
+        "40_7_or_42_8_file": false
+      }
+    ],
+    "generation": [
+      "In residual R, p is the XOR of the columns. R belongs to the repeated-pair stratum exactly when p is an existing nonzero column. Parity extension adjoins its second copy, and puncturing either copy recovers the same residual class.",
+      "Quotient R by the line spanned by p to recover its unique even subcode and remove its unique zero column to recover the [40,7,18] seed. Distinct seed classes cannot produce equivalent residuals.",
+      "Over zero force the nonzero label. Above nonzero double fibers keep both labels. Enumerate every singleton label consistent with odd parity and all 128 odd-coset weights at least 17. Normalize the freedom to add an even row and use the exact full automorphism group of the seed to take orientation orbits.",
+      "Verify each extender runs to completion, preserve one representative per exact orbit, and escalate any unsupported free-bit shape or time/output cap. A signature used to build an inequivalent sample may merge inequivalent classes and is unsuitable for coverage."
+    ],
+    "conditional_budget_cpu_hours": "class_count * mean CPU seconds over the 36 repeated-pair pilot residuals / 3600, plus generation and orbit reduction. The published 352798 caps the count, not the running time."
+  }
+}

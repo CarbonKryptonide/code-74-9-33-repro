@@ -1,0 +1,18 @@
+{
+ "status": "UNSAT",
+ "seconds": 11.449622954999995,
+ "stdout": "UNSAT 17 34250 45251 24 5116",
+ "stderr": "",
+ "counts": {
+  "fixed_set_classes": 17,
+  "systematic_fixed_sets_represented": 34250,
+  "five_label_survivors": 45251,
+  "label_pairs": 24,
+  "xor_compatible_triples_tested": 5116
+ },
+ "limit_seconds": 900,
+ "source": {
+  "file": "gate7_auto_13.cpp",
+  "sha256": "8cbfc8bb6d3ae11edef4319085e44e947b8ccc2c8ca7287fb0c73a974af11a82"
+ }
+}

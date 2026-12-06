@@ -1,0 +1,7 @@
+# Core exact integer / rational certificates and Node.js / C++ replays require NO third-party Python packages.
+# OR-Tools is required only for optional CP-SAT/LP verification modules:
+#   - 03_global_spectral_bounds/gate8b_sprint_certs.py
+#   - 04_anisotropic_h7_obstructions/gate7_global_bounds.py
+#   - 04_anisotropic_h7_obstructions/gate8b_classify75.py
+#   - 02_automorphism_group/01_odd_primes_5_to_73/gate7_auto*.py
+ortools>=9.10

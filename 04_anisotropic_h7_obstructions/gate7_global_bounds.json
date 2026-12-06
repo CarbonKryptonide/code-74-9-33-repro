@@ -1,0 +1,1968 @@
+{
+  "model": {
+    "inputs": [
+      "gate2_macwilliams_results.json (four accepted full split witnesses)",
+      "Gate 2 projectivity, maximum weight 70, residual [41,8,17]",
+      "Gate 6 projective parity-parent theorem"
+    ],
+    "notation": "C has a 9-by-75 generator G with distinct nonzero columns. L=GG^T is alternating, H=ker L has dimension h, U=im L has even dimension r=9-h, and t counts generator columns in U. q(x)=wt(xG)/2 mod 2 has polar form L. Variables A[z,w] count codewords of weight w in the coset z of H.",
+    "single_mark": "For a marked weight-34 word w=xG the sum of its support columns is Lx. Evenness makes the complement sum equal to Lx. The split dual coefficient B[34,1]=B[0,40] counts columns equal to Lx in the complement. A column equal to Lx is automatically outside the support since x.Lx=0. Likewise B[34,0]=B[0,41] detects Lx=0. Gate 2 excludes Lx=0 because the residual has an odd word. Gate 6 imposes B[34,1]=0 on every mark.",
+    "character_bound": "If G0=sum(-1)^(w/2)A_w is nonzero then q vanishes on H and |G0|=2^((9+h)/2). This follows by squaring the quadratic Walsh sum and summing over its difference variable. Translation by a radical element gives vanishing away from U; on U the Walsh coefficient at Lz equals (-1)^q(z) G0 by completing the square. Thus G1=sum(-1)^(w/2)(75-2w)A_w sums those coefficients at the 75 columns and |G1/G0|<=t. Shortening the H generator by its t zeros leaves [75-t,h,>=36] since no mark belongs to H. Griesmer gives t<=75-g(h,36); also t<=2^r-1. This cuts parent spectra even before using the nonzero-column exclusion of Gate 6.",
+    "new_gate6_bound": "When G0!=0, let t_minus=(t-G1/G0)/2 count image columns Lz with q(z)=1. Gate 6 forbids every weight-34 vector in the t_minus corresponding cosets, so A34<=(512-G0)/2-2^h*t_minus. In particular A34<=(512-G0)/2-2^h*max(0,-G1/G0). When h=7 and q on the two-dimensional quotient is anisotropic, t<=75-g(7,36)=1. If t=1, the selected point is Lz. The average weight over z+H is (75-1)/2=37 because z.Lz=0 and the other columns balance on H. All weights there equal 2 modulo 4, while the Gate 6 exclusion makes them >=38. Hence t=0 and G1=0. Appending the three nonzero points of U would produce a projective doubly even [78,9,36] code in this genus.",
+    "quotient_integer_model": [
+      "Use a standard symplectic basis on F2^r, with dot(z,Lb)=B(z,b) pairing adjacent coordinates. Boolean c[b] denotes presence of image point Lb, c[0]=0. Nonnegative integral A[z,w] has row sum 2^h, permitted weights 0,34,36,...,70, A[0,0]=1, all other zero weights vanish, A[0,34]=0, total A34>=1. Gate 6 imposes A[z,34]<=2^h(1-c[z]) for every z; the comparison run disables only that constraint.",
+      "If q annihilates H, w/2 equals sum z[2i]*z[2i+1] modulo two, with z0+z1 added in the Arf-1 case. If q is nonzero on H, each coset splits equally between weights 0 and 2 mod 4.",
+      "For each z impose sum_w(75-2w)A[z,w]=2^h sum_b (-1)^B(z,b)c[b]. For each b require sum_(z,w) (-1)^B(z,b) K_2(w) A[z,w] = 512 p[b]. Here p[0]=0 by projectivity and 0<=p[b]<=37 since pairs of distinct columns with a fixed nonzero sum form a matching.",
+      "Also impose nonnegative degree-3 and degree-4 Fourier-Krawtchouk numerators and sum_(z,w)(-1)^B(z,b) binom(w,j) A[z,w] divisible by 2^(9-j) at j=3,...,8. Successive Krawtchouk rows are obtained from these binomial rows using K_j(w)=sum_i (-2)^i binom(w,i) binom(75-i,j-i). For every supplied feasible quotient witness, evaluate all 76*2^r transform rows with arbitrary-precision integers, including every omitted positivity condition. Division by 512 counts coordinate subsets of size j summing to Lb."
+    ],
+    "projective_line_model": "For each sorted triple of nonzero weights i,j,k, count distinct unordered sets of messages {x,y,x+y} of those weights. Summing its weight-pair multiplicities recovers every A_i*A_j or binom(A_i,2). For each marked weight produce the aggregate split spectrum by summing all ordered choices of mark and companion per plane and inserting 0 and the mark. Enforce degree-1/2 projectivity rows on every marked weight and the zero Gate 2/6 syndrome counts on weight 34, plus at least one pair each of residual weights 17 and 18 per mark in aggregate. In the a17_min case retain at least the supplied one-mark witness in its aggregate. SCIP proposes plane multiplicities; CP-SAT checks all of them as fixed exact integers. Postcheck records higher split row defects. Feasibility here applies only to the stated low-degree system.",
+    "anisotropic_reduction": "In this genus a target is equivalent to a projective doubly even [78,9,36] containing a line: append U minus zero in the forward direction. In reverse, puncturing three columns a,b,a+b preserves evenness and loses 0 or 2 from each word, hence d>=34; Griesmer excludes 36 and the rank stays 9. Its Gram rank becomes 2 and q equals 1 on the three nonzero quotient cosets. A d=36 word hitting that line twice residualizes to the same even length-42 parity parent. To disprove this branch for a fixed P, one sufficient test is the existence of a doubly even [78,9,36] extension of P with 36 inside columns. That test covers all puncturings of P.",
+    "interpretation": "These are necessary enumerator systems. A feasible table is not a generator. Agreement on a parent spectrum couples these tests only through that spectrum; a realization of the joint code geometry remains open."
+  },
+  "ortools_version": "9.15.6755",
+  "worker_count": 1,
+  "marked_gate2_tests": {
+    "a17_min": {
+      "parent_weights": {
+        "0": 1,
+        "34": 117,
+        "36": 248,
+        "38": 4,
+        "40": 38,
+        "42": 55,
+        "44": 8,
+        "46": 12,
+        "48": 25,
+        "50": 3,
+        "58": 1
+      },
+      "parent_dual_B3": 0,
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          1
+        ],
+        [
+          16,
+          18,
+          52
+        ],
+        [
+          17,
+          19,
+          96
+        ],
+        [
+          14,
+          20,
+          34
+        ],
+        [
+          16,
+          20,
+          4
+        ],
+        [
+          10,
+          24,
+          25
+        ],
+        [
+          9,
+          25,
+          3
+        ],
+        [
+          17,
+          25,
+          27
+        ],
+        [
+          14,
+          26,
+          4
+        ],
+        [
+          16,
+          28,
+          8
+        ],
+        [
+          9,
+          33,
+          1
+        ]
+      ],
+      "single_mark_dual_rows_checked": 1470,
+      "B_34_0": 0,
+      "B_34_1": 0,
+      "G0": 128,
+      "G1": 0,
+      "hull": 5,
+      "image_columns_required_at_least": 0,
+      "image_columns_permitted_at_most": 4,
+      "character_bound_status": "PASSES"
+    },
+    "a17_max": {
+      "parent_weights": {
+        "0": 1,
+        "34": 247,
+        "36": 8,
+        "38": 21,
+        "40": 178,
+        "42": 15,
+        "46": 31,
+        "48": 5,
+        "50": 6
+      },
+      "parent_dual_B3": 59,
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          57
+        ],
+        [
+          16,
+          18,
+          8
+        ],
+        [
+          14,
+          20,
+          105
+        ],
+        [
+          17,
+          21,
+          2
+        ],
+        [
+          11,
+          23,
+          19
+        ],
+        [
+          15,
+          23,
+          5
+        ],
+        [
+          17,
+          23,
+          32
+        ],
+        [
+          16,
+          24,
+          8
+        ],
+        [
+          13,
+          25,
+          12
+        ],
+        [
+          17,
+          25,
+          1
+        ],
+        [
+          12,
+          28,
+          1
+        ],
+        [
+          16,
+          32,
+          5
+        ]
+      ],
+      "single_mark_dual_rows_checked": 1470,
+      "B_34_0": 0,
+      "B_34_1": 0,
+      "G0": -128,
+      "G1": -1792,
+      "hull": 5,
+      "image_columns_required_at_least": 14,
+      "image_columns_permitted_at_most": 4,
+      "character_bound_status": "EXCLUDED"
+    },
+    "b33_or_above": {
+      "parent_weights": {
+        "0": 1,
+        "34": 227,
+        "36": 52,
+        "38": 20,
+        "40": 117,
+        "42": 23,
+        "44": 69,
+        "46": 1,
+        "60": 1,
+        "62": 1
+      },
+      "parent_dual_B3": 34,
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          53
+        ],
+        [
+          16,
+          18,
+          52
+        ],
+        [
+          17,
+          21,
+          10
+        ],
+        [
+          12,
+          22,
+          68
+        ],
+        [
+          17,
+          23,
+          56
+        ],
+        [
+          16,
+          24,
+          5
+        ],
+        [
+          17,
+          25,
+          9
+        ],
+        [
+          8,
+          36,
+          1
+        ],
+        [
+          10,
+          36,
+          1
+        ]
+      ],
+      "single_mark_dual_rows_checked": 1470,
+      "B_34_0": 0,
+      "B_34_1": 0,
+      "G0": -32,
+      "G1": -2592,
+      "hull": 1,
+      "image_columns_required_at_least": 81,
+      "image_columns_permitted_at_most": 39,
+      "character_bound_status": "EXCLUDED"
+    },
+    "b41": {
+      "parent_weights": {
+        "0": 1,
+        "34": 181,
+        "36": 85,
+        "38": 87,
+        "40": 107,
+        "42": 1,
+        "44": 15,
+        "46": 1,
+        "48": 32,
+        "58": 2
+      },
+      "parent_dual_B3": 0,
+      "split_pairs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          17,
+          17,
+          45
+        ],
+        [
+          16,
+          18,
+          52
+        ],
+        [
+          17,
+          19,
+          4
+        ],
+        [
+          14,
+          20,
+          2
+        ],
+        [
+          16,
+          20,
+          24
+        ],
+        [
+          17,
+          21,
+          26
+        ],
+        [
+          12,
+          22,
+          4
+        ],
+        [
+          17,
+          23,
+          52
+        ],
+        [
+          10,
+          24,
+          32
+        ],
+        [
+          12,
+          24,
+          1
+        ],
+        [
+          14,
+          24,
+          11
+        ],
+        [
+          16,
+          24,
+          1
+        ],
+        [
+          17,
+          41,
+          1
+        ]
+      ],
+      "single_mark_dual_rows_checked": 1470,
+      "B_34_0": 0,
+      "B_34_1": 0,
+      "G0": -32,
+      "G1": -2144,
+      "hull": 1,
+      "image_columns_required_at_least": 67,
+      "image_columns_permitted_at_most": 39,
+      "character_bound_status": "EXCLUDED"
+    }
+  },
+  "coset_runs": [
+    {
+      "gram_rank": 2,
+      "hull": 7,
+      "arf": 0,
+      "gate6": true,
+      "time_limit_seconds": 12,
+      "cp_sat_status": "OPTIMAL",
+      "exact_t": null,
+      "branches": 694,
+      "wall_seconds": 0.1601622000016505,
+      "image_column_labels": [],
+      "coset_counts": {
+        "0": {
+          "0": 1,
+          "36": 108,
+          "44": 2,
+          "48": 15,
+          "52": 2
+        },
+        "1": {
+          "36": 104,
+          "44": 24
+        },
+        "2": {
+          "36": 91,
+          "40": 31,
+          "44": 1,
+          "48": 5
+        },
+        "3": {
+          "34": 88,
+          "42": 8,
+          "46": 32
+        }
+      },
+      "parent_weights": {
+        "0": 1,
+        "34": 88,
+        "36": 303,
+        "40": 31,
+        "42": 8,
+        "44": 27,
+        "46": 32,
+        "48": 20,
+        "52": 2
+      },
+      "full_coset_transform_violations": [],
+      "full_coset_transform_rows": 304,
+      "fixed_spectrum": null
+    },
+    {
+      "gram_rank": 2,
+      "hull": 7,
+      "arf": 1,
+      "gate6": true,
+      "time_limit_seconds": 12,
+      "cp_sat_status": "OPTIMAL",
+      "exact_t": null,
+      "branches": 880,
+      "wall_seconds": 0.20790540000598412,
+      "image_column_labels": [],
+      "coset_counts": {
+        "0": {
+          "0": 1,
+          "36": 101,
+          "40": 1,
+          "44": 19,
+          "48": 6
+        },
+        "1": {
+          "34": 36,
+          "38": 87,
+          "54": 5
+        },
+        "2": {
+          "34": 68,
+          "38": 34,
+          "46": 26
+        },
+        "3": {
+          "34": 70,
+          "38": 4,
+          "42": 54
+        }
+      },
+      "parent_weights": {
+        "0": 1,
+        "34": 174,
+        "36": 101,
+        "38": 125,
+        "40": 1,
+        "42": 54,
+        "44": 19,
+        "46": 26,
+        "48": 6,
+        "54": 5
+      },
+      "full_coset_transform_violations": [],
+      "full_coset_transform_rows": 304,
+      "formal_length78_after_appending_image_line": {
+        "weights": {
+          "0": 1,
+          "36": 275,
+          "40": 126,
+          "44": 73,
+          "48": 32,
+          "56": 5
+        },
+        "B3": 25
+      },
+      "fixed_spectrum": null
+    },
+    {
+      "gram_rank": 2,
+      "hull": 7,
+      "arf": null,
+      "gate6": true,
+      "time_limit_seconds": 12,
+      "cp_sat_status": "OPTIMAL",
+      "exact_t": null,
+      "branches": 111,
+      "wall_seconds": 0.13301079999655485,
+      "image_column_labels": [],
+      "coset_counts": {
+        "0": {
+          "0": 1,
+          "36": 54,
+          "38": 64,
+          "44": 2,
+          "48": 7
+        },
+        "1": {
+          "34": 44,
+          "36": 49,
+          "42": 20,
+          "44": 6,
+          "48": 8,
+          "52": 1
+        },
+        "2": {
+          "34": 44,
+          "36": 48,
+          "40": 4,
+          "42": 20,
+          "48": 12
+        },
+        "3": {
+          "34": 39,
+          "36": 55,
+          "38": 1,
+          "42": 22,
+          "44": 1,
+          "46": 1,
+          "48": 6,
+          "50": 1,
+          "52": 2
+        }
+      },
+      "parent_weights": {
+        "0": 1,
+        "34": 127,
+        "36": 206,
+        "38": 65,
+        "40": 4,
+        "42": 62,
+        "44": 9,
+        "46": 1,
+        "48": 33,
+        "50": 1,
+        "52": 3
+      },
+      "full_coset_transform_violations": [],
+      "full_coset_transform_rows": 304,
+      "fixed_spectrum": null
+    },
+    {
+      "gram_rank": 4,
+      "hull": 5,
+      "arf": 0,
+      "gate6": true,
+      "time_limit_seconds": 12,
+      "cp_sat_status": "OPTIMAL",
+      "exact_t": null,
+      "branches": 11806,
+      "wall_seconds": 6.495628300006501,
+      "image_column_labels": [],
+      "coset_counts": {
+        "0": {
+          "0": 1,
+          "36": 24,
+          "48": 7
+        },
+        "1": {
+          "36": 20,
+          "40": 12
+        },
+        "2": {
+          "36": 26,
+          "44": 6
+        },
+        "3": {
+          "34": 20,
+          "38": 4,
+          "46": 8
+        },
+        "4": {
+          "36": 27,
+          "40": 1,
+          "44": 1,
+          "48": 3
+        },
+        "5": {
+          "36": 28,
+          "48": 4
+        },
+        "6": {
+          "36": 28,
+          "48": 4
+        },
+        "7": {
+          "34": 18,
+          "42": 14
+        },
+        "8": {
+          "36": 24,
+          "40": 6,
+          "48": 2
+        },
+        "9": {
+          "36": 20,
+          "40": 12
+        },
+        "10": {
+          "36": 28,
+          "48": 4
+        },
+        "11": {
+          "34": 19,
+          "42": 12,
+          "50": 1
+        },
+        "12": {
+          "34": 18,
+          "42": 14
+        },
+        "13": {
+          "34": 22,
+          "42": 5,
+          "46": 4,
+          "58": 1
+        },
+        "14": {
+          "34": 20,
+          "42": 10,
+          "50": 2
+        },
+        "15": {
+          "36": 23,
+          "40": 7,
+          "44": 1,
+          "48": 1
+        }
+      },
+      "parent_weights": {
+        "0": 1,
+        "34": 117,
+        "36": 248,
+        "38": 4,
+        "40": 38,
+        "42": 55,
+        "44": 8,
+        "46": 12,
+        "48": 25,
+        "50": 3,
+        "58": 1
+      },
+      "full_coset_transform_violations": [],
+      "full_coset_transform_rows": 1216,
+      "fixed_spectrum": "a17_min"
+    },
+    {
+      "gram_rank": 2,
+      "hull": 7,
+      "arf": 1,
+      "gate6": false,
+      "time_limit_seconds": 12,
+      "cp_sat_status": "OPTIMAL",
+      "exact_t": 1,
+      "branches": 3443,
+      "wall_seconds": 0.5826384000101825,
+      "image_column_labels": [
+        1
+      ],
+      "coset_counts": {
+        "0": {
+          "0": 1,
+          "36": 113,
+          "44": 3,
+          "48": 10,
+          "56": 1
+        },
+        "1": {
+          "34": 62,
+          "38": 56,
+          "50": 10
+        },
+        "2": {
+          "34": 64,
+          "42": 64
+        },
+        "3": {
+          "34": 40,
+          "38": 68,
+          "46": 20
+        }
+      },
+      "parent_weights": {
+        "0": 1,
+        "34": 166,
+        "36": 113,
+        "38": 124,
+        "42": 64,
+        "44": 3,
+        "46": 20,
+        "48": 10,
+        "50": 10,
+        "56": 1
+      },
+      "full_coset_transform_violations": [],
+      "full_coset_transform_rows": 304,
+      "fixed_spectrum": null
+    },
+    {
+      "gram_rank": 2,
+      "hull": 7,
+      "arf": 1,
+      "gate6": true,
+      "time_limit_seconds": 12,
+      "cp_sat_status": "INFEASIBLE",
+      "exact_t": 1,
+      "branches": 0,
+      "wall_seconds": 0.0048823999968590215,
+      "fixed_spectrum": null
+    }
+  ],
+  "projective_line_runs": [
+    {
+      "status": "OPTIMAL",
+      "wall_seconds": 6.179909700003918,
+      "branches": 0,
+      "scip_limit_seconds": 30,
+      "scip_status": 0,
+      "cp_limit_seconds": 5.0,
+      "parent_weights": {
+        "0": 1,
+        "34": 117,
+        "36": 248,
+        "38": 4,
+        "40": 38,
+        "42": 55,
+        "44": 8,
+        "46": 12,
+        "48": 25,
+        "50": 3,
+        "58": 1
+      },
+      "planes": [
+        [
+          34,
+          34,
+          34,
+          39
+        ],
+        [
+          34,
+          34,
+          36,
+          3352
+        ],
+        [
+          34,
+          34,
+          38,
+          86
+        ],
+        [
+          34,
+          34,
+          40,
+          1087
+        ],
+        [
+          34,
+          34,
+          42,
+          725
+        ],
+        [
+          34,
+          34,
+          44,
+          269
+        ],
+        [
+          34,
+          34,
+          46,
+          340
+        ],
+        [
+          34,
+          34,
+          48,
+          687
+        ],
+        [
+          34,
+          34,
+          50,
+          104
+        ],
+        [
+          34,
+          34,
+          58,
+          19
+        ],
+        [
+          34,
+          36,
+          36,
+          10337
+        ],
+        [
+          34,
+          36,
+          38,
+          5
+        ],
+        [
+          34,
+          36,
+          42,
+          1616
+        ],
+        [
+          34,
+          36,
+          46,
+          13
+        ],
+        [
+          34,
+          36,
+          48,
+          4
+        ],
+        [
+          34,
+          38,
+          38,
+          3
+        ],
+        [
+          34,
+          38,
+          40,
+          1
+        ],
+        [
+          34,
+          38,
+          42,
+          200
+        ],
+        [
+          34,
+          38,
+          44,
+          2
+        ],
+        [
+          34,
+          38,
+          48,
+          82
+        ],
+        [
+          34,
+          40,
+          40,
+          5
+        ],
+        [
+          34,
+          40,
+          42,
+          1374
+        ],
+        [
+          34,
+          40,
+          44,
+          1
+        ],
+        [
+          34,
+          40,
+          46,
+          4
+        ],
+        [
+          34,
+          40,
+          48,
+          878
+        ],
+        [
+          34,
+          40,
+          50,
+          4
+        ],
+        [
+          34,
+          42,
+          42,
+          63
+        ],
+        [
+          34,
+          42,
+          44,
+          346
+        ],
+        [
+          34,
+          42,
+          46,
+          652
+        ],
+        [
+          34,
+          42,
+          48,
+          560
+        ],
+        [
+          34,
+          42,
+          50,
+          74
+        ],
+        [
+          34,
+          42,
+          58,
+          37
+        ],
+        [
+          34,
+          44,
+          44,
+          7
+        ],
+        [
+          34,
+          44,
+          46,
+          8
+        ],
+        [
+          34,
+          44,
+          50,
+          24
+        ],
+        [
+          34,
+          44,
+          58,
+          3
+        ],
+        [
+          34,
+          46,
+          50,
+          36
+        ],
+        [
+          34,
+          46,
+          58,
+          11
+        ],
+        [
+          34,
+          48,
+          50,
+          2
+        ],
+        [
+          34,
+          48,
+          58,
+          25
+        ],
+        [
+          34,
+          50,
+          58,
+          3
+        ],
+        [
+          36,
+          36,
+          36,
+          1704
+        ],
+        [
+          36,
+          36,
+          38,
+          481
+        ],
+        [
+          36,
+          36,
+          40,
+          4638
+        ],
+        [
+          36,
+          36,
+          42,
+          5524
+        ],
+        [
+          36,
+          36,
+          44,
+          797
+        ],
+        [
+          36,
+          36,
+          46,
+          1262
+        ],
+        [
+          36,
+          36,
+          48,
+          2146
+        ],
+        [
+          36,
+          36,
+          50,
+          236
+        ],
+        [
+          36,
+          36,
+          58,
+          95
+        ],
+        [
+          36,
+          38,
+          44,
+          25
+        ],
+        [
+          36,
+          40,
+          48,
+          1
+        ],
+        [
+          36,
+          40,
+          50,
+          109
+        ],
+        [
+          36,
+          40,
+          58,
+          38
+        ],
+        [
+          36,
+          42,
+          42,
+          3
+        ],
+        [
+          36,
+          42,
+          44,
+          73
+        ],
+        [
+          36,
+          42,
+          46,
+          1
+        ],
+        [
+          36,
+          42,
+          48,
+          787
+        ],
+        [
+          36,
+          42,
+          50,
+          91
+        ],
+        [
+          36,
+          42,
+          58,
+          18
+        ],
+        [
+          36,
+          44,
+          44,
+          11
+        ],
+        [
+          36,
+          44,
+          46,
+          78
+        ],
+        [
+          36,
+          44,
+          48,
+          191
+        ],
+        [
+          36,
+          44,
+          58,
+          1
+        ],
+        [
+          36,
+          46,
+          46,
+          38
+        ],
+        [
+          36,
+          46,
+          48,
+          283
+        ],
+        [
+          36,
+          46,
+          58,
+          1
+        ],
+        [
+          36,
+          48,
+          48,
+          285
+        ],
+        [
+          36,
+          48,
+          50,
+          72
+        ],
+        [
+          38,
+          38,
+          50,
+          3
+        ],
+        [
+          38,
+          40,
+          40,
+          75
+        ],
+        [
+          38,
+          40,
+          44,
+          1
+        ],
+        [
+          38,
+          42,
+          42,
+          1
+        ],
+        [
+          38,
+          42,
+          48,
+          18
+        ],
+        [
+          38,
+          44,
+          58,
+          4
+        ],
+        [
+          38,
+          46,
+          46,
+          24
+        ],
+        [
+          38,
+          50,
+          50,
+          3
+        ],
+        [
+          40,
+          40,
+          40,
+          9
+        ],
+        [
+          40,
+          40,
+          42,
+          206
+        ],
+        [
+          40,
+          40,
+          44,
+          146
+        ],
+        [
+          40,
+          40,
+          46,
+          221
+        ],
+        [
+          40,
+          40,
+          48,
+          23
+        ],
+        [
+          40,
+          42,
+          42,
+          145
+        ],
+        [
+          40,
+          42,
+          44,
+          4
+        ],
+        [
+          40,
+          42,
+          48,
+          10
+        ],
+        [
+          40,
+          44,
+          48,
+          6
+        ],
+        [
+          40,
+          46,
+          46,
+          1
+        ],
+        [
+          40,
+          46,
+          48,
+          8
+        ],
+        [
+          40,
+          48,
+          50,
+          1
+        ],
+        [
+          42,
+          42,
+          42,
+          422
+        ],
+        [
+          42,
+          42,
+          44,
+          6
+        ],
+        [
+          42,
+          42,
+          46,
+          1
+        ],
+        [
+          42,
+          44,
+          44,
+          2
+        ],
+        [
+          42,
+          44,
+          46,
+          1
+        ],
+        [
+          42,
+          46,
+          46,
+          2
+        ],
+        [
+          44,
+          44,
+          44,
+          2
+        ],
+        [
+          44,
+          44,
+          46,
+          2
+        ],
+        [
+          44,
+          46,
+          46,
+          1
+        ],
+        [
+          44,
+          46,
+          48,
+          3
+        ],
+        [
+          46,
+          48,
+          48,
+          3
+        ],
+        [
+          48,
+          48,
+          48,
+          4
+        ]
+      ],
+      "higher_split_transform_violation_counts": {
+        "34": {
+          "divisibility": 330,
+          "sign": 1
+        },
+        "36": {
+          "divisibility": 350,
+          "sign": 3
+        },
+        "38": {
+          "divisibility": 272,
+          "sign": 3
+        },
+        "40": {
+          "divisibility": 343,
+          "sign": 4
+        },
+        "42": {
+          "divisibility": 353,
+          "sign": 2
+        },
+        "44": {
+          "divisibility": 336,
+          "sign": 4
+        },
+        "46": {
+          "divisibility": 284,
+          "sign": 3
+        },
+        "48": {
+          "divisibility": 331,
+          "sign": 3
+        },
+        "50": {
+          "divisibility": 312,
+          "sign": 4
+        },
+        "58": {
+          "divisibility": 234,
+          "sign": 3
+        }
+      },
+      "fixed_single_mark_split": "a17_min"
+    },
+    {
+      "status": "OPTIMAL",
+      "wall_seconds": 4.4570589999930235,
+      "branches": 0,
+      "scip_limit_seconds": 30,
+      "scip_status": 0,
+      "cp_limit_seconds": 5.0,
+      "parent_weights": {
+        "0": 1,
+        "34": 174,
+        "36": 101,
+        "38": 125,
+        "40": 1,
+        "42": 54,
+        "44": 19,
+        "46": 26,
+        "48": 6,
+        "54": 5
+      },
+      "planes": [
+        [
+          34,
+          34,
+          34,
+          393
+        ],
+        [
+          34,
+          34,
+          36,
+          5855
+        ],
+        [
+          34,
+          34,
+          38,
+          6456
+        ],
+        [
+          34,
+          34,
+          40,
+          43
+        ],
+        [
+          34,
+          34,
+          42,
+          90
+        ],
+        [
+          34,
+          34,
+          44,
+          1045
+        ],
+        [
+          34,
+          34,
+          46,
+          308
+        ],
+        [
+          34,
+          34,
+          48,
+          60
+        ],
+        [
+          34,
+          34,
+          54,
+          15
+        ],
+        [
+          34,
+          36,
+          38,
+          202
+        ],
+        [
+          34,
+          36,
+          42,
+          2885
+        ],
+        [
+          34,
+          36,
+          46,
+          2507
+        ],
+        [
+          34,
+          36,
+          54,
+          270
+        ],
+        [
+          34,
+          38,
+          38,
+          1191
+        ],
+        [
+          34,
+          38,
+          40,
+          12
+        ],
+        [
+          34,
+          38,
+          42,
+          5239
+        ],
+        [
+          34,
+          38,
+          46,
+          31
+        ],
+        [
+          34,
+          38,
+          48,
+          746
+        ],
+        [
+          34,
+          38,
+          54,
+          226
+        ],
+        [
+          34,
+          40,
+          42,
+          50
+        ],
+        [
+          34,
+          40,
+          46,
+          23
+        ],
+        [
+          34,
+          40,
+          54,
+          3
+        ],
+        [
+          34,
+          42,
+          42,
+          51
+        ],
+        [
+          34,
+          42,
+          44,
+          637
+        ],
+        [
+          34,
+          42,
+          46,
+          50
+        ],
+        [
+          34,
+          42,
+          48,
+          28
+        ],
+        [
+          34,
+          42,
+          54,
+          225
+        ],
+        [
+          34,
+          44,
+          46,
+          486
+        ],
+        [
+          34,
+          44,
+          54,
+          93
+        ],
+        [
+          34,
+          46,
+          46,
+          325
+        ],
+        [
+          34,
+          46,
+          48,
+          150
+        ],
+        [
+          34,
+          46,
+          54,
+          11
+        ],
+        [
+          34,
+          54,
+          54,
+          6
+        ],
+        [
+          36,
+          36,
+          36,
+          1624
+        ],
+        [
+          36,
+          36,
+          38,
+          3
+        ],
+        [
+          36,
+          36,
+          40,
+          49
+        ],
+        [
+          36,
+          36,
+          42,
+          5
+        ],
+        [
+          36,
+          36,
+          48,
+          120
+        ],
+        [
+          36,
+          36,
+          54,
+          1
+        ],
+        [
+          36,
+          38,
+          38,
+          5191
+        ],
+        [
+          36,
+          38,
+          40,
+          1
+        ],
+        [
+          36,
+          38,
+          42,
+          120
+        ],
+        [
+          36,
+          38,
+          44,
+          1854
+        ],
+        [
+          36,
+          38,
+          54,
+          60
+        ],
+        [
+          36,
+          40,
+          42,
+          1
+        ],
+        [
+          36,
+          40,
+          54,
+          1
+        ],
+        [
+          36,
+          42,
+          42,
+          1077
+        ],
+        [
+          36,
+          42,
+          48,
+          268
+        ],
+        [
+          36,
+          42,
+          54,
+          16
+        ],
+        [
+          36,
+          44,
+          48,
+          65
+        ],
+        [
+          36,
+          46,
+          54,
+          119
+        ],
+        [
+          36,
+          48,
+          48,
+          2
+        ],
+        [
+          36,
+          48,
+          54,
+          29
+        ],
+        [
+          36,
+          54,
+          54,
+          4
+        ],
+        [
+          38,
+          38,
+          38,
+          30
+        ],
+        [
+          38,
+          38,
+          40,
+          54
+        ],
+        [
+          38,
+          38,
+          42,
+          17
+        ],
+        [
+          38,
+          38,
+          44,
+          110
+        ],
+        [
+          38,
+          38,
+          46,
+          931
+        ],
+        [
+          38,
+          38,
+          54,
+          166
+        ],
+        [
+          38,
+          40,
+          44,
+          1
+        ],
+        [
+          38,
+          40,
+          46,
+          3
+        ],
+        [
+          38,
+          42,
+          44,
+          4
+        ],
+        [
+          38,
+          42,
+          46,
+          1346
+        ],
+        [
+          38,
+          42,
+          48,
+          1
+        ],
+        [
+          38,
+          42,
+          54,
+          6
+        ],
+        [
+          38,
+          44,
+          44,
+          142
+        ],
+        [
+          38,
+          44,
+          46,
+          8
+        ],
+        [
+          38,
+          44,
+          48,
+          3
+        ],
+        [
+          38,
+          44,
+          54,
+          1
+        ],
+        [
+          40,
+          42,
+          42,
+          1
+        ],
+        [
+          40,
+          42,
+          54,
+          1
+        ],
+        [
+          40,
+          44,
+          44,
+          9
+        ],
+        [
+          40,
+          48,
+          48,
+          3
+        ],
+        [
+          42,
+          42,
+          42,
+          31
+        ],
+        [
+          42,
+          42,
+          44,
+          190
+        ],
+        [
+          42,
+          42,
+          46,
+          1
+        ],
+        [
+          42,
+          42,
+          48,
+          7
+        ],
+        [
+          42,
+          42,
+          54,
+          11
+        ],
+        [
+          42,
+          44,
+          48,
+          5
+        ],
+        [
+          42,
+          46,
+          48,
+          6
+        ],
+        [
+          42,
+          48,
+          48,
+          1
+        ],
+        [
+          44,
+          44,
+          48,
+          20
+        ],
+        [
+          44,
+          48,
+          54,
+          1
+        ],
+        [
+          48,
+          48,
+          48,
+          3
+        ]
+      ],
+      "higher_split_transform_violation_counts": {
+        "34": {
+          "divisibility": 128
+        },
+        "36": {
+          "divisibility": 345,
+          "sign": 2
+        },
+        "38": {
+          "divisibility": 140,
+          "sign": 3
+        },
+        "40": {
+          "divisibility": 336,
+          "sign": 4
+        },
+        "42": {
+          "divisibility": 254,
+          "sign": 3
+        },
+        "44": {
+          "divisibility": 354
+        },
+        "46": {
+          "divisibility": 272,
+          "sign": 1
+        },
+        "48": {
+          "divisibility": 331,
+          "sign": 4
+        },
+        "54": {
+          "sign": 3,
+          "divisibility": 160
+        }
+      },
+      "fixed_single_mark_split": null
+    }
+  ],
+  "compare_t1_anisotropic": {
+    "without_gate6": "OPTIMAL",
+    "with_gate6": "INFEASIBLE"
+  }
+}

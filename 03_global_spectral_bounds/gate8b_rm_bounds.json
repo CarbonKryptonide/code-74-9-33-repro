@@ -1,0 +1,695 @@
+{
+  "format": "gate8b_rm_bounds_v1",
+  "theorem_global_B3_upper_bound": 78,
+  "moment_identity": {
+    "constant": 1011,
+    "second_moment": 831,
+    "griesmer_checks": {
+      "g2(6,40)": 80,
+      "g2(7,12)": 26,
+      "g2(7,40)": 81
+    }
+  },
+  "other_179_genera_check": {
+    "max_other_genus": [
+      3,
+      0,
+      0
+    ],
+    "max_other_rational_B3": "66967843/876470",
+    "max_other_float_B3": 76.406315,
+    "all_other_179_genera_below_78": true
+  },
+  "anisotropic_h7_top_enumeration": {
+    "84": {
+      "budget": 3,
+      "surviving_count": 0,
+      "solutions": []
+    },
+    "83": {
+      "budget": 15,
+      "surviving_count": 0,
+      "solutions": []
+    },
+    "82": {
+      "budget": 27,
+      "surviving_count": 0,
+      "solutions": []
+    },
+    "81": {
+      "budget": 39,
+      "surviving_count": 0,
+      "solutions": []
+    },
+    "80": {
+      "budget": 51,
+      "surviving_count": 0,
+      "solutions": []
+    },
+    "79": {
+      "budget": 63,
+      "surviving_count": 0,
+      "solutions": []
+    },
+    "78": {
+      "budget": 75,
+      "surviving_count": 1,
+      "solutions": [
+        {
+          "H_mod8": 56,
+          "N_mod8": 40,
+          "total_mod8_in_E78": 96,
+          "H": {
+            "0": 1,
+            "36": 71,
+            "40": 55,
+            "44": 1
+          },
+          "N": {
+            "34": 231,
+            "38": 5,
+            "42": 113,
+            "46": 35
+          }
+        }
+      ]
+    },
+    "77": {
+      "budget": 87,
+      "surviving_count": 2,
+      "solutions": [
+        {
+          "H_mod8": 52,
+          "N_mod8": 44,
+          "total_mod8_in_E78": 96,
+          "H": {
+            "0": 1,
+            "36": 73,
+            "40": 51,
+            "44": 3
+          },
+          "N": {
+            "34": 229,
+            "38": 9,
+            "42": 111,
+            "46": 35
+          }
+        },
+        {
+          "H_mod8": 56,
+          "N_mod8": 40,
+          "total_mod8_in_E78": 96,
+          "H": {
+            "0": 1,
+            "36": 72,
+            "40": 54,
+            "48": 1
+          },
+          "N": {
+            "34": 230,
+            "38": 6,
+            "42": 114,
+            "46": 34
+          }
+        }
+      ]
+    },
+    "76": {
+      "budget": 99,
+      "surviving_count": 3,
+      "solutions": [
+        {
+          "H_mod8": 48,
+          "N_mod8": 48,
+          "total_mod8_in_E78": 96,
+          "H": {
+            "0": 1,
+            "36": 75,
+            "40": 47,
+            "44": 5
+          },
+          "N": {
+            "34": 227,
+            "38": 13,
+            "42": 109,
+            "46": 35
+          }
+        },
+        {
+          "H_mod8": 52,
+          "N_mod8": 44,
+          "total_mod8_in_E78": 96,
+          "H": {
+            "0": 1,
+            "36": 74,
+            "40": 50,
+            "44": 2,
+            "48": 1
+          },
+          "N": {
+            "34": 228,
+            "38": 10,
+            "42": 112,
+            "46": 34
+          }
+        },
+        {
+          "H_mod8": 56,
+          "N_mod8": 40,
+          "total_mod8_in_E78": 96,
+          "H": {
+            "0": 1,
+            "36": 71,
+            "40": 55,
+            "44": 1
+          },
+          "N": {
+            "34": 230,
+            "38": 7,
+            "42": 113,
+            "46": 33,
+            "50": 1
+          }
+        }
+      ]
+    }
+  },
+  "gate8a_h7_witness_refinement": {
+    "total_h7_witnesses": 21,
+    "excluded_count": 18,
+    "surviving_count": 3,
+    "surviving_B3": [
+      21,
+      30,
+      37
+    ],
+    "records": [
+      {
+        "index": 0,
+        "B3": 0,
+        "A34": 150,
+        "w_max": 50,
+        "H_weights": [
+          0,
+          36,
+          48
+        ],
+        "H_mod8": 20,
+        "coset_mod8": [
+          92,
+          68,
+          68
+        ],
+        "total_mod8_in_E78": 248,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "H_weights_divisible_by_3_implies_[25,7,12]_contradicting_g2(7,12)=26",
+          "wt(g|_H)=20_not_in_RM(3,7)"
+        ]
+      },
+      {
+        "index": 1,
+        "B3": 12,
+        "A34": 156,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          48
+        ],
+        "H_mod8": 20,
+        "coset_mod8": [
+          76,
+          76,
+          76
+        ],
+        "total_mod8_in_E78": 248,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "H_weights_divisible_by_3_implies_[25,7,12]_contradicting_g2(7,12)=26",
+          "wt(g|_H)=20_not_in_RM(3,7)"
+        ]
+      },
+      {
+        "index": 2,
+        "B3": 13,
+        "A34": 174,
+        "w_max": 54,
+        "H_weights": [
+          0,
+          36,
+          40,
+          44,
+          48
+        ],
+        "H_mod8": 8,
+        "coset_mod8": [
+          20,
+          72,
+          64
+        ],
+        "total_mod8_in_E78": 164,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_H)=8_not_in_RM(3,7)",
+          "wt(g|_C1)=20_not_in_RM(3,7)"
+        ]
+      },
+      {
+        "index": 3,
+        "B3": 21,
+        "A34": 168,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 32,
+        "coset_mod8": [
+          72,
+          72,
+          72
+        ],
+        "total_mod8_in_E78": 248,
+        "status": "SURVIVES_RM_AND_DIV3",
+        "obstructions": []
+      },
+      {
+        "index": 4,
+        "B3": 27,
+        "A34": 168,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          44,
+          48
+        ],
+        "H_mod8": 8,
+        "coset_mod8": [
+          72,
+          72,
+          72
+        ],
+        "total_mod8_in_E78": 224,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_H)=8_not_in_RM(3,7)"
+        ]
+      },
+      {
+        "index": 5,
+        "B3": 30,
+        "A34": 180,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 44,
+        "coset_mod8": [
+          68,
+          68,
+          68
+        ],
+        "total_mod8_in_E78": 248,
+        "status": "SURVIVES_RM_AND_DIV3",
+        "obstructions": []
+      },
+      {
+        "index": 6,
+        "B3": 37,
+        "A34": 180,
+        "w_max": 46,
+        "H_weights": [
+          0,
+          36,
+          40,
+          44
+        ],
+        "H_mod8": 16,
+        "coset_mod8": [
+          68,
+          68,
+          68
+        ],
+        "total_mod8_in_E78": 220,
+        "status": "SURVIVES_RM_AND_DIV3",
+        "obstructions": []
+      },
+      {
+        "index": 7,
+        "B3": 44,
+        "A34": 198,
+        "w_max": 52,
+        "H_weights": [
+          0,
+          36,
+          48,
+          52
+        ],
+        "H_mod8": 12,
+        "coset_mod8": [
+          12,
+          12,
+          12
+        ],
+        "total_mod8_in_E78": 48,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_H)=12_not_in_RM(3,7)",
+          "wt(g|_C1)=12_not_in_RM(3,7)",
+          "wt(g|_C2)=12_not_in_RM(3,7)",
+          "wt(g|_C3)=12_not_in_RM(3,7)",
+          "wt(g)=48_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 8,
+        "B3": 55,
+        "A34": 204,
+        "w_max": 52,
+        "H_weights": [
+          0,
+          36,
+          48,
+          52
+        ],
+        "H_mod8": 16,
+        "coset_mod8": [
+          8,
+          8,
+          8
+        ],
+        "total_mod8_in_E78": 40,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_C1)=8_not_in_RM(3,7)",
+          "wt(g|_C2)=8_not_in_RM(3,7)",
+          "wt(g|_C3)=8_not_in_RM(3,7)",
+          "wt(g)=40_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 9,
+        "B3": 65,
+        "A34": 225,
+        "w_max": 50,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 48,
+        "coset_mod8": [
+          0,
+          0,
+          0
+        ],
+        "total_mod8_in_E78": 48,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g)=48_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 10,
+        "B3": 66,
+        "A34": 210,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          48
+        ],
+        "H_mod8": 20,
+        "coset_mod8": [
+          4,
+          4,
+          4
+        ],
+        "total_mod8_in_E78": 32,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "H_weights_divisible_by_3_implies_[25,7,12]_contradicting_g2(7,12)=26",
+          "wt(g|_H)=20_not_in_RM(3,7)",
+          "wt(g|_C1)=4_not_in_RM(3,7)",
+          "wt(g|_C2)=4_not_in_RM(3,7)",
+          "wt(g|_C3)=4_not_in_RM(3,7)",
+          "wt(g)=32_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 11,
+        "B3": 67,
+        "A34": 222,
+        "w_max": 50,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 40,
+        "coset_mod8": [
+          0,
+          0,
+          0
+        ],
+        "total_mod8_in_E78": 40,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g)=40_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 12,
+        "B3": 69,
+        "A34": 219,
+        "w_max": 50,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 32,
+        "coset_mod8": [
+          0,
+          0,
+          0
+        ],
+        "total_mod8_in_E78": 32,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g)=32_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 13,
+        "B3": 71,
+        "A34": 216,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 24,
+        "coset_mod8": [
+          0,
+          0,
+          0
+        ],
+        "total_mod8_in_E78": 24,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g)=24_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 14,
+        "B3": 73,
+        "A34": 216,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          44,
+          48
+        ],
+        "H_mod8": 16,
+        "coset_mod8": [
+          0,
+          0,
+          0
+        ],
+        "total_mod8_in_E78": 16,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g)=16_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 15,
+        "B3": 74,
+        "A34": 222,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 36,
+        "coset_mod8": [
+          4,
+          4,
+          4
+        ],
+        "total_mod8_in_E78": 48,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_C1)=4_not_in_RM(3,7)",
+          "wt(g|_C2)=4_not_in_RM(3,7)",
+          "wt(g|_C3)=4_not_in_RM(3,7)",
+          "wt(g)=48_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 16,
+        "B3": 77,
+        "A34": 228,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          40,
+          48
+        ],
+        "H_mod8": 48,
+        "coset_mod8": [
+          8,
+          8,
+          8
+        ],
+        "total_mod8_in_E78": 72,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_C1)=8_not_in_RM(3,7)",
+          "wt(g|_C2)=8_not_in_RM(3,7)",
+          "wt(g|_C3)=8_not_in_RM(3,7)",
+          "wt(g)=72_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 17,
+        "B3": 82,
+        "A34": 222,
+        "w_max": 48,
+        "H_weights": [
+          0,
+          36,
+          44,
+          48
+        ],
+        "H_mod8": 4,
+        "coset_mod8": [
+          4,
+          4,
+          4
+        ],
+        "total_mod8_in_E78": 16,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_H)=4_not_in_RM(3,7)",
+          "wt(g|_C1)=4_not_in_RM(3,7)",
+          "wt(g|_C2)=4_not_in_RM(3,7)",
+          "wt(g|_C3)=4_not_in_RM(3,7)",
+          "wt(g)=16_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 18,
+        "B3": 82,
+        "A34": 228,
+        "w_max": 46,
+        "H_weights": [
+          0,
+          36,
+          40,
+          44
+        ],
+        "H_mod8": 28,
+        "coset_mod8": [
+          8,
+          8,
+          8
+        ],
+        "total_mod8_in_E78": 52,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_C1)=8_not_in_RM(3,7)",
+          "wt(g|_C2)=8_not_in_RM(3,7)",
+          "wt(g|_C3)=8_not_in_RM(3,7)",
+          "wt(g)=52_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 19,
+        "B3": 84,
+        "A34": 224,
+        "w_max": 46,
+        "H_weights": [
+          0,
+          36,
+          40,
+          44
+        ],
+        "H_mod8": 4,
+        "coset_mod8": [
+          0,
+          0,
+          16
+        ],
+        "total_mod8_in_E78": 20,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_H)=4_not_in_RM(3,7)",
+          "wt(g)=20_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      },
+      {
+        "index": 20,
+        "B3": 83,
+        "A34": 223,
+        "w_max": 46,
+        "H_weights": [
+          0,
+          36,
+          40,
+          44
+        ],
+        "H_mod8": 4,
+        "coset_mod8": [
+          0,
+          0,
+          20
+        ],
+        "total_mod8_in_E78": 24,
+        "status": "EXCLUDED",
+        "obstructions": [
+          "wt(g|_H)=4_not_in_RM(3,7)",
+          "wt(g|_C3)=20_not_in_RM(3,7)",
+          "wt(g)=24_forbidden_in_RM(3,9)_for_[78,9,36]"
+        ]
+      }
+    ]
+  }
+}

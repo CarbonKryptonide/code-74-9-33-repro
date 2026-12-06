@@ -1,0 +1,81 @@
+{
+  "geometry": 9,
+  "profiles": 13,
+  "checked": 117,
+  "pairs": 0,
+  "solutions": 0,
+  "summary": [
+    {
+      "maxCounts": [
+        0,
+        0,
+        33
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        36
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        65
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        5
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        49
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        23
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        45
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        6
+      ],
+      "testedHere": 0
+    },
+    {
+      "maxCounts": [
+        0,
+        0,
+        67
+      ],
+      "testedHere": 0
+    }
+  ]
+}
