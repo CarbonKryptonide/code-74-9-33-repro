@@ -3,10 +3,14 @@
 ## Main Results
 
 1. **Gram-Image & Projective Line Bounds** (`gate7_global_bounds.py`, `gate7_global_bounds.json`):
-   - Establishes $t \le \min(2^{9-h}-1,\; 75 - g_2(h,36))$ and the structural equivalence: an anisotropic $h=7$ $[75,9,34]_2$ code exists if and only if a projective doubly-even $[78,9,36]_2$ code containing a 3-point projective line exists.
+   - Establishes $t \le \min(2^{9-h}-1, 75 - g_2(h,36))$ and the structural equivalence: an anisotropic $h=7$ $[75,9,34]_2$ code exists if and only if a projective doubly-even $[78,9,36]_2$ code containing a 3-point projective line exists.
 2. **Exact Exclusions of Both Published Kurz $[75,7,36]_2$ Seeds** (`gate8b_kurz_m1_m2.py`, `gate8b_m1_walsh.cpp`, `gate8b_kurz_seeds.json`, `gate8b_kurz_m1_m2.json`):
    - **Universal Parseval-on-cosets inequality**: for any nonzero $h \in H$ of weight $w$ in a $[75,7,36]_2$ hull extending to a projective $[75,9,34]_2$ code,
-     $$w \le 62 + \tfrac{1}{3}(c_2^{\mathrm{in}} - c_2^{\mathrm{out}}) + (c_3^{\mathrm{in}} - c_3^{\mathrm{out}}) + 2(c_4^{\mathrm{in}} - c_4^{\mathrm{out}}), \qquad m_v \le 2.$$
+
+     ```math
+     w \le 62 + \tfrac{1}{3}(c_2^{\mathrm{in}} - c_2^{\mathrm{out}}) + (c_3^{\mathrm{in}} - c_3^{\mathrm{out}}) + 2(c_4^{\mathrm{in}} - c_4^{\mathrm{out}}), \qquad m_v \le 2.
+     ```
+
    - **Kurz M2** ($36^{76}40^{50}64^1$, $\max m_v = 2$, from Kurz `arXiv:2610.39870` p. 15): proved **UNSAT analytically with zero search** ($186 > 180$, bound $w \le 63 < 64$).
    - **Kurz M1** ($36^{75}40^{51}60^1$, projective): proved **1-row UNSAT across all 150/150 admissible outside cosets** via an exact $4\times 16$ $V_2^\perp$-coset Walsh-slack C++ engine (`gate8b_m1_walsh.cpp`, ~13s on 1 core, with an embedded positive control).
 3. **Real $[75,7,36]_2$ Seed Catalog & Constructive Scan** (`gate8b_classify75.py`, `gate8b_de75_7_36.json`, `gate8b_sa_lottery.cpp`, `gate8b_sa_lottery.json`):
