@@ -9,6 +9,14 @@ url: "https://github.com/CarbonKryptonide/code-74-9-33-repro"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-06"
+doi: "10.5281/zenodo.24887560"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24887560"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24887561"
+    description: "Zenodo Version v1.0.0 DOI"
 keywords:
   - coding theory
   - binary linear codes

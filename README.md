@@ -1,6 +1,13 @@
 # Structural Obstructions, Automorphism Restrictions, and Exact Spectral Bounds for Binary Linear $[74,9,33]_2$ Codes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887560.svg)](https://doi.org/10.5281/zenodo.24887560)
+[![Release v1.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24887561.svg)](https://doi.org/10.5281/zenodo.24887561)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Reproducibility package and computer-assisted proof archive accompanying our manuscript on the open existence problem for binary linear $[74,9,33]_2$ codes (equivalently, even projective binary linear $[75,9,34]_2$ codes).
+
+- **Zenodo Concept DOI (all versions)**: [`10.5281/zenodo.24887560`](https://doi.org/10.5281/zenodo.24887560)
+- **Zenodo Version `v1.0.0` DOI**: [`10.5281/zenodo.24887561`](https://doi.org/10.5281/zenodo.24887561)
 
 > **Scope note**: The existence of a binary $[74,9,33]_2$ code remains open. Every theorem below is an unconditional necessary structural obstruction proved for any hypothetical even projective $[75,9,34]_2$ code $C$, backed by exact arithmetic certificates and exhaustive finite replays (zero floating-point feasibility decisions, zero unresolved timeouts).
 
@@ -72,3 +79,24 @@ This repository contains all source code, exact certificates, manifests, and aud
 - Every tracked file is covered by `SHA256SUMS.txt`.
 - Independent double-checks are included for critical certificates (e.g., `02_automorphism_group/02_p3_e1_complete/four-block/` ships both Python `check.py` and independent Node.js BigInt `check-ordered.js`; `02_automorphism_group/05_p3_weight70_e_ge_3/c24/` ships both orbit-free `direct.js` and orbit-reduced `independent.js`; `02_automorphism_group/07_p3_e3_c25_narrowing/d17-weight-22-pencil/replay_profile5_patch.js` explicitly closes the 5th outside-weight-(1,1,2) profile at $d_4=17$).
 - Sub-packages that include internal `SHA256SUMS` manifests retain their original files unmodified so every sub-package checksum remains independently verifiable.
+
+---
+
+## Citation
+
+If you use this reproducibility archive or its exact certificates, please cite:
+
+```bibtex
+@software{carbonkryptonide_2026_code74_9_33,
+  author       = {Carbonkryptonide},
+  title        = {{Structural Obstructions, Automorphism Restrictions, and Exact Spectral Bounds for Binary Linear [74,9,33]\_2 Codes: Reproducibility Archive}},
+  version      = {v1.0.0},
+  publisher    = {Zenodo},
+  year         = {2026},
+  month        = dec,
+  doi          = {10.5281/zenodo.24887561},
+  url          = {https://doi.org/10.5281/zenodo.24887561}
+}
+```
+
+The Concept DOI [`10.5281/zenodo.24887560`](https://doi.org/10.5281/zenodo.24887560) always resolves to the latest archival version.
