@@ -20,7 +20,8 @@ This table maps every structural theorem in the manuscript to its exact proof do
 | **$p=3, e=3, c=25, d_4=17$: folded weight 22 excluded (all 5 profiles)** | `02_automorphism_group/07_p3_e3_c25_narrowing/d17-weight-22-pencil/` | `node replay.js` **and** `node replay_profile5_patch.js` | Exact 5-line pencil + label DFS (all 5 profiles) | Node.js | 19.7s + 14.3s |
 | **$p=3, e=3, c=25, d_4=17$: folded weight 20 excluded (all 12 profiles / 737 cases)** | `02_automorphism_group/07_p3_e3_c25_narrowing/d17-hermitian-w20/` | `sh verify.sh` (or via `verify_all.py`) | 2-adic Hermitian bit-layer reconstruction + C++17 exact DFS | Node.js + C++17 | 21.0s |
 | **Pillar 3 — Gate 8A exact rational LP envelope (7,823 decisions, 25 integral witnesses)** | `03_global_spectral_bounds/` | `python3 gate8a_global_joint.py --verify` | Exact `fractions.Fraction` rational arithmetic | Python 3 stdlib | ~18s |
-| **Pillar 3 — Gate 8B $RM(3,9)$ bound $B_3(C) \le 78$** | `03_global_spectral_bounds/` | `python3 gate8b_rm_bounds.py --verify` | Exact integer $RM(3,9)/RM(3,7)$ enumeration | Python 3 stdlib | <2s |
+| **Pillar 3 — Gate 8B original $\mathrm{RM}(3,9)$ bound $B_3(C) \le 78$** | `03_global_spectral_bounds/` | `python3 gate8b_rm_bounds.py --verify` | Exact integer $RM(3,9)/RM(3,7)$ enumeration | Python 3 stdlib | <2s |
+| **Pillar 3 — Reed–Muller support bound $B_3(C)\le75$, and $\le74$ in $(7,-256,0)$** | `03_global_spectral_bounds/` | `python3 gate8b_rm_support_lemma.py` | Exact endpoint enumeration and quadratic-form check | Python 3 stdlib | ~4s |
 | **Pillar 3 — Gate 8B Tang–Fan audit & $p=3$ CP-SAT refinements** | `03_global_spectral_bounds/` | `python3 gate8b_sprint_certs.py --verify` | Exact CP-SAT + GLOP LP | Python 3 + `ortools` | ~12s |
 | **Pillar 4 — Gram/projective bounds & $h=7$ equivalence** | `04_anisotropic_h7_obstructions/` | `python3 gate7_global_bounds.py --verify` | Exact MacWilliams + CP-SAT | Python 3 + `ortools` | ~3s |
 | **Pillar 4 — Kurz M2 analytic UNSAT + Kurz M1 150/150 cosets 1-row UNSAT** | `04_anisotropic_h7_obstructions/` | `python3 gate8b_kurz_m1_m2.py --verify` | Analytic Parseval + C++ exact $4\times 16$ Walsh-slack | Python 3 + C++ (`g++` / WSL) | ~14s |
@@ -30,9 +31,9 @@ This table maps every structural theorem in the manuscript to its exact proof do
 ## Exact Status of Remaining Open Cases
 
 - **Code existence**: $[74,9,33]_2$ remains open.
-- **Surviving hull/Gram genera**: 72 of 180 (with $B_3(C) \le 78$, $90 \le A_{34} \le 228$, $44 \le w_{\max} \le 70$).
+- **Surviving hull/Gram genera**: 72 of 180 (with $B_3(C) \le 75$, $90 \le A_{34} \le 228$, $44 \le w_{\max} \le 70$).
 - **Surviving $p=3$ automorphism classes**: **3 of 40**:
   1. `(e=3, b=3, c=24, f=3)`: fixed-projection rank 3, $w(111) \in \lbrace 11,13,15,17,19\rbrace$, no wt-70 word.
   2. `(e=3, b=3, c=25, f=0)`: $d_4 = 17$, all nonzero folded fixed weights $\in \lbrace 12,14,16,18\rbrace$.
-  3. `(e=4, b=1, c=25, f=0)`: projective $[25,4,17]_4$ complement, unique nonzero fixed word weight $k \in \lbrace 12,14,16,18,20\rbrace$.
+  3. `(e=4, b=1, c=25, f=0)`: projective $[25,4,17]_4$ complement, unique nonzero fixed word weight $k \in \lbrace 12,14,16,20\rbrace$. The plane bound and projective-frame proof for $k=18$ are in `02_automorphism_group/README.md`.
 - **2-group automorphisms** ($p = 2$) remain open.

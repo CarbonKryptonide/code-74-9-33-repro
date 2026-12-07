@@ -18,7 +18,9 @@ Let $C$ be an even projective binary linear $[75,9,34]_2$ code (equivalently, th
 
 - **`(e=3, b=3, c=24, f=3)`** (`06_p3_e3_c24_narrowing/`): fixed-coordinate projection has **rank 3** (rank 2 closed); the unique `111`-fixed word has moving weight $\in \lbrace 11,13,15,17,19\rbrace$ (21 closed); no weight-1 fixed word has moving weight 23 (weight-70 closed).
 - **`(e=3, b=3, c=25, f=0)`** (`07_p3_e3_c25_narrowing/`): quaternary distance is **$d_4 = 17$** ($d_4=18$ closed); all nonzero folded fixed weights lie in **$\lbrace 12,14,16,18\rbrace$** ($w=24$ by hand; $w=22$ closed across all 5 profiles including `replay_profile5_patch.js`; $w=20$ closed across all 12 profiles / 737 cases via Hermitian 2-adic layers + C++17 search).
-- **`(e=4, b=1, c=25, f=0)`**: quaternary constituent is a projective $`[25,4,17]_4`$ code with unique nonzero fixed word of moving weight $k \in \lbrace 12,14,16,18,20\rbrace$ ($k=22$ excluded in Pillar 3 `gate8b_sprint_certs.py`; $k=24$ excluded by $w_{\max}\le 70$).
+- **`(e=4, b=1, c=25, f=0)`**: quaternary constituent is a projective $`[25,4,17]_4`$ code with unique nonzero fixed word of moving weight $k \in \lbrace 12,14,16,20\rbrace$ ($k=18,22$ excluded by the plane bound below and $k=24$ by $w_{\max}\le 70$).
+
+At $c=25$, let $F$ be the fixed word's support, $k=\lvert F\rvert$, and $O$ its complement. The columns indexed by $O$ give distinct points of $\mathrm{PG}(3,4)$ by binary projectivity. A plane section $H$ has $\lvert H\rvert\le8$, and the mixed weight condition $50-k-2\lvert H\rvert+4\lvert F\cap H\rvert\ge34$ gives $2\lvert O\cap H\rvert\le16-k/2$. At $k=22$, a plane through the three outside points violates this bound. At $k=18$, the seven outside points have at most three on any plane. Any five can be normalized to the four coordinate points and $[1:1:1:1]$. A sixth would require its three remaining coordinates, after normalizing the first to $1$, to be pairwise distinct elements of $\mathbb{F}_4\setminus\lbrace 0,1\rbrace$. There are only two such elements.
 
 ## Dependency DAG (Zero Circularity)
 

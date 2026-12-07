@@ -186,10 +186,16 @@ CHECKS: list[Check] = [
     ),
     # --- Pillar 3: Global Spectral Bounds ---
     Check(
+        "p3_gate8b_rm_support_lemma", "Pillar 3", "fast", "python",
+        "03_global_spectral_bounds",
+        ["gate8b_rm_support_lemma.py"],
+        description="RM(3,9) support lemma: B_3(C) <= 75 globally, <= 74 in (7,-256,0)",
+    ),
+    Check(
         "p3_gate8b_rm_bounds", "Pillar 3", "fast", "python",
         "03_global_spectral_bounds",
         ["gate8b_rm_bounds.py", "--verify"],
-        description="Gate 8B RM(3,9) contraction: global real-code bound B_3(C) <= 78",
+        description="Gate 8B RM(3,9) weight counts: replay the original B_3(C) <= 78 bound",
     ),
     Check(
         "p3_gate8a_global_joint", "Pillar 3", "full", "python",
