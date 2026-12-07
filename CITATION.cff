@@ -3,12 +3,15 @@ message: "If you use this reproducibility archive or its exact certificates, ple
 title: "Structural Obstructions, Automorphism Restrictions, and Exact Spectral Bounds for Binary Linear [74,9,33]_2 Codes: Reproducibility Archive"
 type: software
 authors:
-  - name: "Carbonkryptonide"
+  - family-names: "Chen"
+    given-names: "Kangrui"
+    affiliation: "School of Marine Science and Technology, Harbin Institute of Technology, Weihai"
+    email: "2025210112@stu.hit.edu.cn"
 repository-code: "https://github.com/CarbonKryptonide/code-74-9-33-repro"
 url: "https://github.com/CarbonKryptonide/code-74-9-33-repro"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-06"
+version: "1.1.0"
+date-released: "2026-12-07"
 doi: "10.5281/zenodo.24887560"
 identifiers:
   - type: doi
@@ -22,4 +25,5 @@ keywords:
   - binary linear codes
   - projective codes
   - automorphism groups
+  - Reed-Muller codes
   - computer-assisted proof

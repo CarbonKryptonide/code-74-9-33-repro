@@ -1,10 +1,11 @@
 {
   "title": "Structural Obstructions, Automorphism Restrictions, and Exact Spectral Bounds for Binary Linear [74,9,33]_2 Codes: Reproducibility Archive",
   "upload_type": "software",
-  "description": "Complete computer-assisted proof archive and exact verification suite for structural obstructions on hypothetical binary linear [74,9,33]_2 codes (equivalently, even projective binary linear [75,9,34]_2 codes). Includes: (1) residual projectivity across all 352,797 single-repeated-pair orbits from 172 even [40,7,18]_2 seeds; (2) automorphism group restrictions proving |Aut(C)| in {2^a, 3*2^a}, at most 3 fixed points for any order-3 automorphism (37 of 40 p=3 classes closed via exact BigInt/integer Farkas certificates, Hermitian 2-adic layer reconstruction, and exhaustive replays), and w_max(C) <= 68 when 3 | |Aut(C)| (unconditionally <= 70); (3) Gate 8A exact rational joint LP envelope (7,823 decisions, 25 complete integral formal witnesses) and Gate 8B Reed-Muller contraction B_3(C) <= 78; and (4) anisotropic h=7 obstructions excluding both published Kurz [75,7,36]_2 seeds (M1 and M2) and cataloging 1,971 inequivalent real [75,7,36]_2 codes.",
+  "description": "Complete computer-assisted proof archive and exact verification suite for structural obstructions on hypothetical binary linear [74,9,33]_2 codes (equivalently, even projective binary linear [75,9,34]_2 codes). Includes: (1) residual projectivity across all 352,797 single-repeated-pair orbits from 172 even [40,7,18]_2 seeds; (2) automorphism group restrictions proving |Aut(C)| in {2^a, 3*2^a}, at most 3 fixed points for any order-3 automorphism (37 of 40 p=3 classes closed via exact BigInt/integer Farkas certificates, Hermitian 2-adic layer reconstruction, and exhaustive replays, plus elementary PG(3,4) 7-arc exclusion of k=18 in (e,c)=(4,25)), and w_max(C) <= 68 when 3 | |Aut(C)| (unconditionally <= 70); (3) Gate 8A exact rational joint LP envelope (7,823 decisions, 25 complete integral formal witnesses) and Reed-Muller contraction plus doubly-even RM(3,m) support lemma tightening B_3(C) <= 75 globally (<= 74 in anisotropic h=7); and (4) anisotropic h=7 obstructions excluding both published Kurz [75,7,36]_2 seeds (M1 and M2) and cataloging 1,971 inequivalent real [75,7,36]_2 codes.",
   "creators": [
     {
-      "name": "Carbonkryptonide"
+      "name": "Chen, Kangrui",
+      "affiliation": "School of Marine Science and Technology, Harbin Institute of Technology, Weihai"
     }
   ],
   "license": "MIT",
@@ -15,6 +16,7 @@
     "projective codes",
     "automorphism groups",
     "MacWilliams identities",
+    "Reed-Muller codes",
     "computer-assisted proof",
     "reproducibility"
   ],
