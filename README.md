@@ -1,13 +1,13 @@
 # Structural Obstructions, Automorphism Restrictions, and Exact Spectral Bounds for Binary Linear $[74,9,33]_2$ Codes
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887560.svg)](https://doi.org/10.5281/zenodo.24887560)
-[![Release v1.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24887561.svg)](https://doi.org/10.5281/zenodo.24887561)
+[![Release v1.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24913565.svg)](https://doi.org/10.5281/zenodo.24913565)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Reproducibility package and computer-assisted proof archive accompanying our manuscript on the open existence problem for binary linear $[74,9,33]_2$ codes (equivalently, even projective binary linear $[75,9,34]_2$ codes).
 
 - **Zenodo Concept DOI (all versions)**: [`10.5281/zenodo.24887560`](https://doi.org/10.5281/zenodo.24887560)
-- **Zenodo Version `v1.0.0` DOI**: [`10.5281/zenodo.24887561`](https://doi.org/10.5281/zenodo.24887561)
+- **Zenodo Version `v1.1.0` DOI**: [`10.5281/zenodo.24913565`](https://doi.org/10.5281/zenodo.24913565)
 
 > **Scope note**: The existence of a binary $[74,9,33]_2$ code remains open. Every theorem below is an unconditional necessary structural obstruction proved for any hypothetical even projective $[75,9,34]_2$ code $C$, backed by exact arithmetic certificates and exhaustive finite replays (zero floating-point feasibility decisions, zero unresolved timeouts).
 
@@ -87,15 +87,15 @@ This repository contains all source code, exact certificates, manifests, and aud
 If you use this reproducibility archive or its exact certificates, please cite:
 
 ```bibtex
-@software{carbonkryptonide_2026_code74_9_33,
-  author       = {Carbonkryptonide},
+@software{chen_2026_code74_9_33,
+  author       = {Chen, Kangrui},
   title        = {{Structural Obstructions, Automorphism Restrictions, and Exact Spectral Bounds for Binary Linear [74,9,33]\_2 Codes: Reproducibility Archive}},
-  version      = {v1.0.0},
+  version      = {v1.1.0},
   publisher    = {Zenodo},
   year         = {2026},
   month        = dec,
-  doi          = {10.5281/zenodo.24887561},
-  url          = {https://doi.org/10.5281/zenodo.24887561}
+  doi          = {10.5281/zenodo.24913565},
+  url          = {https://doi.org/10.5281/zenodo.24913565}
 }
 ```
 
